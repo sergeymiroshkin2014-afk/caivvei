@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-23T11:36:04+03:00">
+<yml_catalog date="2026-12-23T15:30:17+03:00">
   <shop>
     <name>CAIVVEI</name>
     <company>ИП Мирошкин Сергей Викторович</company>
@@ -4344,6 +4344,2024 @@
         <param name="Технология">LCD</param>
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Разъёмы">USB</param>
+      </offer>
+      <offer id="803208449027" available="false">
+        <name>Проектор JMGO N5S Ultra Max Ultimate Edition</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5s-ultra-max-ultimate-edition</url>
+        <price>184400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6333-6665-4238-a565-646238663165/prj305-view.webp</picture>
+        <description>JMGO N5S Ultra Max Ultimate Edition — домашний проектор DLP 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 1,75–3,39 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">5700 CVIA лм</param>
+        <param name="Проекционное отношение">0,88–1,7:1</param>
+        <param name="Платформа версии">Bonfire OS 7</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="509576919717" available="false">
+        <name>Проектор XGIMI RS 20 Ultra</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-rs-20-ultra</url>
+        <price>139400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3033-3538-4935-b061-643962663564/prj307-view.webp</picture>
+        <description>XGIMI RS 20 Ultra — домашний проектор DLP 4K UHD. Для вечернего кино разметьте на стене ширину будущего экрана. Для 90″ это 199 см, для 110″ — 244 см при формате 16:9.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">4100 CVIA лм</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="167895614667" available="false">
+        <name>Проектор JMGO N5S Turbo</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5s-turbo</url>
+        <price>139400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6366-3239-4834-b465-336164343831/prj310-view.webp</picture>
+        <description>JMGO N5S Turbo — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,17–3,10 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3600 CVIA лм</param>
+        <param name="Проекционное отношение">0,98–1,4:1</param>
+        <param name="Платформа версии">Bonfire OS 7</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="633343208997" available="false">
+        <name>Проектор AWOL Aetherion Plus</name>
+        <vendor>AWOL</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-awol-aetherion-plus</url>
+        <price>158300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3138-3465-4333-b637-323062323638/prj311-view.webp</picture>
+        <description>AWOL Aetherion Plus — ультракороткофокусный проектор DLP 4K UHD. Для установки у стены проверьте глубину тумбы с учётом разъёмов и зазор до экрана по монтажной схеме.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2400 ISO лм</param>
+        <param name="Проекционное отношение">0,2:1</param>
+        <param name="Платформа версии">Google TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="315410655627" available="false">
+        <name>Проектор AWOL Aetherion Pro</name>
+        <vendor>AWOL</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-awol-aetherion-pro</url>
+        <price>178100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3835-6433-4130-b862-313162363331/prj312-view.webp</picture>
+        <description>AWOL Aetherion Pro — ультракороткофокусный проектор DLP 4K UHD. Выбирая высоту тумбы, учтите вертикальное смещение картинки. Нижнюю кромку экрана лучше разметить до крепления.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2600 ISO лм</param>
+        <param name="Проекционное отношение">0,2:1</param>
+        <param name="Платформа версии">Google TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="415227751077" available="false">
+        <name>Проектор Everycom HQ10W Ultra Max</name>
+        <vendor>Everycom</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-everycom-hq10w-ultra-max</url>
+        <price>21500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3937-3132-4336-b830-613264316637/prj313-view.webp</picture>
+        <description>Everycom HQ10W Ultra Max — домашний проектор 1LCD Full HD. Для экрана 16:9 на 100″ понадобится около 221 × 125 см. Перед монтажом проверьте запас места для кабелей.</description>
+        <param name="Технология">1LCD</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="573136041767" available="false">
+        <name>Проектор Epson EH-LS650B</name>
+        <vendor>Epson</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-eh-ls650b</url>
+        <price>152900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6662-3134-4762-a563-383564386637/prj316-view.webp</picture>
+        <description>Epson EH-LS650B — ультракороткофокусный проектор 3LCD 4K UHD. Для 100″ оставьте на стене 221 × 125 см. Отступ тумбы и высоту нижней кромки проверьте по схеме этой версии.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">3LCD</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3600 ANSI лм</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="787876567837" available="false">
+        <name>Проектор JMGO N1 Air 5th Gen Zoom</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n1-air-5th-gen-zoom</url>
+        <price>48500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3664-3837-4430-a364-633332323638/prj317-view.webp</picture>
+        <description>JMGO N1 Air 5th Gen Zoom — портативный проектор Full HD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 1,95–2,59 м без цифрового уменьшения.</description>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1800 CVIA лм</param>
+        <param name="Проекционное отношение">0,98–1,3:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="Источник света">RGB-лазер</param>
+        <param name="Зум">Оптический</param>
+      </offer>
+      <offer id="881443038137" available="false">
+        <name>Проектор XGIMI M1</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-m1</url>
+        <price>76400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6161-3630-4162-b834-653933326265/prj320-view.webp</picture>
+        <description>XGIMI M1 — домашний проектор DLP Full HD. Если планируете смотреть днём, проверьте засветку стены из окна до выбора диагонали. При том же световом потоке меньший кадр будет ярче.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1400 ANSI лм</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="972351392207" available="false">
+        <name>Проектор XGIMI Z6X 5th Gen</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-z6x-5th-gen</url>
+        <price>34100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3834-3138-4133-a431-383739396537/prj321-view.webp</picture>
+        <description>XGIMI Z6X 5th Gen — домашний проектор DLP Full HD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1100 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="719144647277" available="false">
+        <name>Проектор XGIMI Vibe One Battery Powered</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-vibe-one-battery-powered</url>
+        <price>20600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6539-6632-4536-b639-383135613932/prj323-view.webp</picture>
+        <description>XGIMI Vibe One Battery Powered — портативный проектор Full HD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 3,17 м без цифрового уменьшения.</description>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">250 ANSI лм</param>
+        <param name="Проекционное отношение">1,3:1</param>
+        <param name="Платформа версии">Google TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+        <param name="Аккумулятор">Встроенный</param>
+      </offer>
+      <offer id="123757600777" available="false">
+        <name>Проектор XGIMI Horizon 20 Pro</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-horizon-20-pro</url>
+        <price>188900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6132-3261-4461-b935-646365363230/prj327-view.webp</picture>
+        <description>XGIMI Horizon 20 Pro — домашний проектор DLP 4K UHD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,92–3,65 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">4100 ISO лм</param>
+        <param name="Проекционное отношение">1,2–1,5:1</param>
+        <param name="Платформа версии">Google TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="892775498617" available="false">
+        <name>Проектор XGIMI Aura 2</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-aura-2</url>
+        <price>242900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3438-6438-4662-b731-663062623533/prj329-view.webp</picture>
+        <description>XGIMI Aura 2 — ультракороткофокусный проектор DLP 4K UHD. Для установки у стены проверьте глубину тумбы с учётом разъёмов и зазор до экрана по монтажной схеме.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2300 ISO лм</param>
+        <param name="Проекционное отношение">0,177:1</param>
+        <param name="Платформа версии">Google TV</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="940757661387" available="false">
+        <name>Проектор XGIMI Z9X Flagship</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-z9x-flagship</url>
+        <price>66500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3163-6464-4262-a133-613662336262/prj330-view.webp</picture>
+        <description>XGIMI Z9X Flagship — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,17–2,88 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">1650 ANSI лм</param>
+        <param name="Проекционное отношение">0,98–1,3:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="345999409697" available="false">
+        <name>Проектор JMGO O3 Pro</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-o3-pro</url>
+        <price>98900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6162-6336-4830-a237-643239666332/prj331-view.webp</picture>
+        <description>JMGO O3 Pro — ультракороткофокусный проектор 4K UHD. Для 100″ оставьте на стене 221 × 125 см. Отступ тумбы и высоту нижней кромки проверьте по схеме этой версии.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Проекционное отношение">0,18:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="991911037687" available="false">
+        <name>Проектор JMGO N5 Pro</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5-pro</url>
+        <price>98900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3533-3166-4034-a365-636638353736/prj333-view.webp</picture>
+        <description>JMGO N5 Pro — домашний проектор 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 1,75–3,39 м без цифрового уменьшения.</description>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3100 CVIA лм</param>
+        <param name="Проекционное отношение">0,88–1,7:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="453285845397" available="false">
+        <name>Проектор JMGO N5 Pro Max</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5-pro-max</url>
+        <price>116900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3461-6539-4531-b635-616263386436/prj334-view.webp</picture>
+        <description>JMGO N5 Pro Max — домашний проектор 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 1,95–3,76 м без цифрового уменьшения.</description>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3600 CVIA лм</param>
+        <param name="Проекционное отношение">0,88–1,7:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="283690998007" available="false">
+        <name>Проектор JMGO N5 Ultra Max</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5-ultra-max</url>
+        <price>148400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3537-3736-4163-b066-336236393731/prj335-view.webp</picture>
+        <description>JMGO N5 Ultra Max — домашний проектор 4K UHD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,14–4,14 м без цифрового уменьшения.</description>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Проекционное отношение">0,88–1,7:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="880386858197" available="false">
+        <name>Проектор JMGO N5S Pro Ultimate Edition</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5s-pro-ultimate-edition</url>
+        <price>107900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3832-3734-4766-a466-383836366231/prj337-view.webp</picture>
+        <description>JMGO N5S Pro Ultimate Edition — домашний проектор DLP 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 1,95–2,79 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3600 CVIA лм</param>
+        <param name="Проекционное отношение">0,98–1,4:1</param>
+        <param name="Платформа версии">Bonfire OS 7</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="378676270497" available="false">
+        <name>Проектор XGIMI Z7X High Brightness Edition</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-z7x-high-brightness-edition</url>
+        <price>45800</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6638-3638-4564-b539-616265313438/prj338-view.webp</picture>
+        <description>XGIMI Z7X High Brightness Edition — домашний проектор DLP Full HD. При выборе места для полки проверьте, где окажется центр объектива относительно экрана. Так удастся избежать сильной коррекции трапеции.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="843129304107" available="false">
+        <name>Проектор Changhong Jenovox M5000 Mini</name>
+        <vendor>Changhong</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-changhong-jenovox-m5000-mini</url>
+        <price>30500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3237-6339-4636-b835-353833626538/prj339-view.webp</picture>
+        <description>Changhong Jenovox M5000 Mini — домашний проектор DLP Full HD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,92 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1000 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="762223530067" available="false">
+        <name>Проектор Formovie Cinema Edge</name>
+        <vendor>Formovie</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-formovie-cinema-edge</url>
+        <price>143900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6339-6534-4532-b862-383130373532/prj240-view.webp</picture>
+        <description>Formovie Cinema Edge — ультракороткофокусный проектор DLP 4K UHD. Для 100″ оставьте на стене 221 × 125 см. Отступ тумбы и высоту нижней кромки проверьте по схеме этой версии.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="995509217597" available="false">
+        <name>Проектор Dangbei Freedo</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-freedo</url>
+        <price>35900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6139-3062-4537-b633-393035303533/prj343-view.webp</picture>
+        <description>Dangbei Freedo — портативный проектор DLP Full HD. Для вечернего кино разметьте на стене ширину будущего экрана. Для 90″ это 199 см, для 110″ — 244 см при формате 16:9.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="395745800037" available="false">
+        <name>Проектор Vidda C5 Ultra Max</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c5-ultra-max</url>
+        <price>170900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6264-3064-4436-b333-633039313566/prj347-view.webp</picture>
+        <description>Vidda C5 Ultra Max — домашний проектор DLP 4K UHD. Для вечернего кино разметьте на стене ширину будущего экрана. Для 90″ это 199 см, для 110″ — 244 см при формате 16:9.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">4700 CVIA лм</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="473525715897" available="false">
+        <name>Проектор XGIMI RS30 Highlight</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-rs30-highlight</url>
+        <price>85400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6662-6466-4638-a131-363037643039/prj348-view.webp</picture>
+        <description>XGIMI RS30 Highlight — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,17–2,88 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3600 CVIA лм</param>
+        <param name="Проекционное отношение">0,98–1,3:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="533908537277" available="false">
+        <name>Проектор AWOL Aetherion Max</name>
+        <vendor>AWOL</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-awol-aetherion-max</url>
+        <price>222200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6637-3864-4663-b336-623335393135/prj349-view.webp</picture>
+        <description>AWOL Aetherion Max — ультракороткофокусный проектор DLP 4K UHD. Для 100″ оставьте на стене 221 × 125 см. Отступ тумбы и высоту нижней кромки проверьте по схеме этой версии.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3300 ISO лм</param>
+        <param name="Проекционное отношение">0,2:1</param>
+        <param name="Платформа версии">Google TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="714360666747" available="false">
+        <name>Проектор Valerion VisionMaster Max</name>
+        <vendor>Valerion</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-valerion-visionmaster-max</url>
+        <price>217700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3662-3066-4165-a334-653764373366/prj350-view.webp</picture>
+        <description>Valerion VisionMaster Max — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 1,99–3,32 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3500 ISO лм</param>
+        <param name="Проекционное отношение">0,9–1,5:1</param>
+        <param name="Платформа версии">Google TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="396959324807" available="false">
+        <name>Проектор Dangbei S9 Ultra Max</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-s9-ultra-max</url>
+        <price>188900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3535-3863-4036-b464-356465373134/prj353-view.webp</picture>
+        <description>Dangbei S9 Ultra Max — домашний проектор DLP 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 1,95–3,19 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">5800 CVIA лм</param>
+        <param name="Проекционное отношение">0,98–1,6:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="207156009017" available="false">
+        <name>Проектор Dangbei Mars Pro 4K</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-mars-pro-4k</url>
+        <price>80900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3161-6564-4534-b935-643139366564/prj354-view.webp</picture>
+        <description>Dangbei Mars Pro 4K — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="393132239787" available="false">
+        <name>Проектор Dangbei Mars Pro 2 DBOX02</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-mars-pro-2-dbox02</url>
+        <price>107900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6633-3530-4839-b035-623936626237/prj355-view.webp</picture>
+        <description>Dangbei Mars Pro 2 DBOX02 — домашний проектор DLP 4K UHD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 3,09 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Проекционное отношение">1,27:1</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="634635347407" available="false">
+        <name>Проектор Dangbei S7 Ultra Pro</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-s7-ultra-pro</url>
+        <price>161900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3163-3538-4638-a133-303632633263/prj356-view.webp</picture>
+        <description>Dangbei S7 Ultra Pro — домашний проектор 4K UHD. Если планируете смотреть днём, проверьте засветку стены из окна до выбора диагонали. При том же световом потоке меньший кадр будет ярче.</description>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">5300 CVIA лм</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="110327852737" available="false">
+        <name>Проектор Vidda C2 Pro</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c2-pro</url>
+        <price>89900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6537-3330-4932-b832-303433313934/prj358-view.webp</picture>
+        <description>Vidda C2 Pro — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 1,99–3,32 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2600 CVIA лм</param>
+        <param name="Проекционное отношение">0,9–1,5:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="961234100467" available="false">
+        <name>Проектор Vidda C5 Boundless Master</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c5-boundless-master</url>
+        <price>251900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3430-6662-4237-b030-653938353637/prj363-view.webp</picture>
+        <description>Vidda C5 Boundless Master — домашний проектор 4K UHD. Для вечернего кино разметьте на стене ширину будущего экрана. Для 90″ это 199 см, для 110″ — 244 см при формате 16:9.</description>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">6800 CVIA лм</param>
+        <param name="Проекционное отношение">0,84–2,0:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="905701871447" available="false">
+        <name>Проектор Epson EF-52</name>
+        <vendor>Epson</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-ef-52</url>
+        <price>71900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6333-6665-4238-a565-646238663165/prj305-view.webp</picture>
+        <description>Epson EF-52 — домашний проектор 3LCD 4K UHD. Для экрана 16:9 на 100″ понадобится около 221 × 125 см. Перед монтажом проверьте запас места для кабелей.</description>
+        <param name="Технология">3LCD</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">1000 ISO лм</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="703513386817" available="false">
+        <name>Проектор Epson EF-51</name>
+        <vendor>Epson</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-ef-51</url>
+        <price>58400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3439-6532-4436-b533-353938663062/prj366-view.webp</picture>
+        <description>Epson EF-51 — домашний проектор 3LCD 4K UHD. При выборе места для полки проверьте, где окажется центр объектива относительно экрана. Так удастся избежать сильной коррекции трапеции.</description>
+        <param name="Технология">3LCD</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">700 ISO лм</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="171773487527" available="false">
+        <name>Проектор Epson EF-50T</name>
+        <vendor>Epson</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-ef-50t</url>
+        <price>49400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6136-6561-4538-b435-363233343163/prj367-view.webp</picture>
+        <description>Epson EF-50T — домашний проектор 3LCD 4K UHD. Для вечернего кино разметьте на стене ширину будущего экрана. Для 90″ это 199 см, для 110″ — 244 см при формате 16:9.</description>
+        <param name="Технология">3LCD</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">700 ISO лм</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="558566812327" available="false">
+        <name>Проектор Voxflix VF71</name>
+        <vendor>Voxflix</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-voxflix-vf71</url>
+        <price>14300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3535-3563-4537-a562-323061646234/prj368-view.webp</picture>
+        <description>Voxflix VF71 — домашний проектор 1LCD Full HD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 3,10 м без цифрового уменьшения.</description>
+        <param name="Технология">1LCD</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Проекционное отношение">1,4:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="668050828827" available="false">
+        <name>Проектор Dangbei D6X</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-d6x</url>
+        <price>47600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6539-3838-4435-b430-323031663732/prj369-view.webp</picture>
+        <description>Dangbei D6X — домашний проектор DLP Full HD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">720 CVIA лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="517628467727" available="false">
+        <name>Проектор Xiaomi Mi Laser Projector 150 MJJGYY02FM</name>
+        <vendor>Xiaomi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-mi-laser-projector-150-mjjgyy02fm</url>
+        <price>144000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6266-3562-4436-b430-656133336536/prj370-view.webp</picture>
+        <description>Xiaomi Mi Laser Projector 150 MJJGYY02FM — ультракороткофокусный проектор DLP Full HD. Для 100″ оставьте на стене 221 × 125 см. Отступ тумбы и высоту нижней кромки проверьте по схеме этой версии.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1677 ANSI лм</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="Платформа версии">MIUI TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="437988430367" available="false">
+        <name>Проектор Formovie Dice</name>
+        <vendor>Formovie</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-formovie-dice</url>
+        <price>42200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3533-6134-4832-a462-393638613739/prj372-view.webp</picture>
+        <description>Formovie Dice — портативный проектор DLP Full HD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">700 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">MIUI TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="189926100557" available="false">
+        <name>Проектор Fengmi Smart</name>
+        <vendor>Fengmi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-fengmi-smart</url>
+        <price>67400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6663-3862-4230-a663-346364396638/prj373-view.webp</picture>
+        <description>Fengmi Smart — домашний проектор DLP Full HD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">700 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">MIUI TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="294972830107" available="false">
+        <name>Проектор Fengmi R1 (R1C)</name>
+        <vendor>Fengmi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-fengmi-r1-r1c</url>
+        <price>61100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3361-6439-4639-b333-656634383737/prj375-view.webp</picture>
+        <description>Fengmi R1 (R1C) — ультракороткофокусный проектор DLP Full HD. Выбирая высоту тумбы, учтите вертикальное смещение картинки. Нижнюю кромку экрана лучше разметить до крепления.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1600 ANSI лм</param>
+        <param name="Проекционное отношение">0,33:1</param>
+        <param name="Платформа версии">FengOS</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="717832747517" available="false">
+        <name>Проектор Fengmi R1 Nano</name>
+        <vendor>Fengmi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-fengmi-r1-nano</url>
+        <price>44900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6433-3262-4538-a564-363638393034/prj376-view.webp</picture>
+        <description>Fengmi R1 Nano — ультракороткофокусный проектор DLP Full HD. Для 100″ оставьте на стене 221 × 125 см. Отступ тумбы и высоту нижней кромки проверьте по схеме этой версии.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1200 ANSI лм</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="Платформа версии">FengOS</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="137423501037" available="false">
+        <name>Проектор Xiaomi Full-Color Laser Theater RGB</name>
+        <vendor>Xiaomi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-full-color-laser-theater-rgb</url>
+        <price>84000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3436-6235-4165-b831-356336353636/prj377-view.webp</picture>
+        <description>Xiaomi Full-Color Laser Theater RGB — домашний проектор LCoS Full HD. Для экрана 16:9 на 100″ понадобится около 221 × 125 см. Перед монтажом проверьте запас места для кабелей.</description>
+        <param name="Технология">LCoS</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1400 ANSI лм</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+        <param name="Тип проекции">Короткофокусная</param>
+      </offer>
+      <offer id="279736077907" available="false">
+        <name>Проектор Fengmi U5000</name>
+        <vendor>Fengmi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-fengmi-u5000</url>
+        <price>67400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6266-3562-4436-b430-656133336536/prj370-view.webp</picture>
+        <description>Fengmi U5000 — ультракороткофокусный проектор DLP Full HD. Для установки у стены проверьте глубину тумбы с учётом разъёмов и зазор до экрана по монтажной схеме.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1600 ANSI лм</param>
+        <param name="Проекционное отношение">0,33:1</param>
+        <param name="Платформа версии">FengOS</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="782340305147" available="false">
+        <name>Проектор XGIMI Z8X New</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-z8x-new</url>
+        <price>54000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3531-3337-4433-b937-343630373638/prj381-view.webp</picture>
+        <description>XGIMI Z8X New — домашний проектор DLP Full HD. Для экрана 16:9 на 100″ понадобится около 221 × 125 см. Перед монтажом проверьте запас места для кабелей.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1200 ANSI лм</param>
+        <param name="Платформа версии">Android</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="236268687297" available="false">
+        <name>Проектор XGIMI RS Pro 2</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-rs-pro-2</url>
+        <price>126800</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3261-3936-4237-b430-306131616230/prj382-view.webp</picture>
+        <description>XGIMI RS Pro 2 — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2200 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="682337906017" available="false">
+        <name>Проектор XGIMI Halo</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-halo</url>
+        <price>54000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3635-3364-4363-b934-323663353132/prj383-view.webp</picture>
+        <description>XGIMI Halo — портативный проектор DLP Full HD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,92 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">800 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="327246833647" available="false">
+        <name>Проектор JMGO N5 Ultra</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5-ultra</url>
+        <price>143900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3862-3736-4461-b138-316462616565/prj387-view.webp</picture>
+        <description>JMGO N5 Ultra — домашний проектор 4K UHD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,14–4,14 м без цифрового уменьшения.</description>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Проекционное отношение">0,88–1,7:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="933389337417" available="false">
+        <name>Проектор JMGO N5S Ultra</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5s-ultra</url>
+        <price>152900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6537-6431-4335-b235-643466363730/prj388-view.webp</picture>
+        <description>JMGO N5S Ultra — домашний проектор 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 1,95–3,76 м без цифрового уменьшения.</description>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">5200 CVIA лм</param>
+        <param name="Проекционное отношение">0,88–1,7:1</param>
+        <param name="Платформа версии">Bonfire OS 7</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="833558278187" available="false">
+        <name>Проектор JMGO N5S Pro Max</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5s-pro-max</url>
+        <price>143900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3363-6362-4039-a364-376438393531/prj389-view.webp</picture>
+        <description>JMGO N5S Pro Max — домашний проектор 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 1,75–3,39 м без цифрового уменьшения.</description>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">4000 CVIA лм</param>
+        <param name="Проекционное отношение">0,88–1,7:1</param>
+        <param name="Платформа версии">Bonfire OS 7</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="104311312617" available="false">
+        <name>Проектор JMGO N5S Pro Max Ultimate Edition</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5s-pro-max-ultimate-edition</url>
+        <price>134900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6335-6433-4237-b635-656232306338/prj391-view.webp</picture>
+        <description>JMGO N5S Pro Max Ultimate Edition — домашний проектор DLP 4K UHD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,14–4,14 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">4200 CVIA лм</param>
+        <param name="Проекционное отношение">0,88–1,7:1</param>
+        <param name="Платформа версии">Bonfire OS 7</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="774755081417" available="false">
+        <name>Проектор JMGO N5S Ultra Ultimate Edition</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5s-ultra-ultimate-edition</url>
+        <price>152900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6432-6438-4361-b738-626538383161/prj392-view.webp</picture>
+        <description>JMGO N5S Ultra Ultimate Edition — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 1,95–3,76 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">5600 CVIA лм</param>
+        <param name="Проекционное отношение">0,88–1,7:1</param>
+        <param name="Платформа версии">Bonfire OS 7</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="716863553987" available="false">
+        <name>Проектор Fengmi Vogue</name>
+        <vendor>Fengmi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-fengmi-vogue</url>
+        <price>87200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3636-3239-4636-b939-653865393230/prj393-view.webp</picture>
+        <description>Fengmi Vogue — домашний проектор DLP Full HD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,19 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1500 ANSI лм</param>
+        <param name="Проекционное отношение">1,1:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="726134172787" available="false">
+        <name>Проектор Xiaomi Mijia Laser Projector 1S 4K MJJGTYDS04FM</name>
+        <vendor>Xiaomi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-mijia-laser-projector-1s-4k-mjjgtyds04fm</url>
+        <price>148200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3761-6261-4134-a461-333566353332/prj394-view.webp</picture>
+        <description>Xiaomi Mijia Laser Projector 1S 4K MJJGTYDS04FM — ультракороткофокусный проектор DLP 4K UHD. Для 100″ оставьте на стене 221 × 125 см. Отступ тумбы и высоту нижней кромки проверьте по схеме этой версии.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2000 ANSI лм</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="148876622887" available="false">
+        <name>Проектор Xiaomi Mi Smart Compact Projector M055MGN</name>
+        <vendor>Xiaomi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-mi-smart-compact-projector-m055mgn</url>
+        <price>43100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3938-3836-4536-a166-393961333935/prj396-view.webp</picture>
+        <description>Xiaomi Mi Smart Compact Projector M055MGN — портативный проектор DLP Full HD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">500 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="634459675477" available="false">
+        <name>Проектор Xiaomi Mijia Laser Home 2400</name>
+        <vendor>Xiaomi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-mijia-laser-home-2400</url>
+        <price>89900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3137-3937-4030-b763-623564376632/prj397-view.webp</picture>
+        <description>Xiaomi Mijia Laser Home 2400 — домашний проектор DLP Full HD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">2400 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="303311698567" available="false">
+        <name>Проектор JMGO U1</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-u1</url>
+        <price>300500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3732-6634-4139-b838-363537636638/prj018-view.webp</picture>
+        <description>JMGO U1 — ультракороткофокусный проектор DLP 4K UHD. Для установки у стены проверьте глубину тумбы с учётом разъёмов и зазор до экрана по монтажной схеме.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2000 ANSI лм</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="448500207747" available="false">
+        <name>Проектор Fengmi Mi Laser Cinema 4K</name>
+        <vendor>Fengmi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-fengmi-mi-laser-cinema-4k</url>
+        <price>251900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6339-6534-4532-b862-383130373532/prj240-view.webp</picture>
+        <description>Fengmi Mi Laser Cinema 4K — ультракороткофокусный проектор DLP 4K UHD. Для 100″ оставьте на стене 221 × 125 см. Отступ тумбы и высоту нижней кромки проверьте по схеме этой версии.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2000 ANSI лм</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="Платформа версии">MIUI TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="518148071857" available="false">
+        <name>Проектор JMGO X3</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-x3</url>
+        <price>108000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3165-3964-4034-b761-616437643836/prj401-view.webp</picture>
+        <description>JMGO X3 — домашний проектор DLP 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">1500 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="255079874527" available="false">
+        <name>Проектор XGIMI H3</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-h3</url>
+        <price>88100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3137-3735-4063-b833-656564666435/prj403-view.webp</picture>
+        <description>XGIMI H3 — домашний проектор DLP Full HD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,92 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1900 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="744880378127" available="false">
+        <name>Проектор XGIMI Lune 4K</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-lune-4k</url>
+        <price>206100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3631-6663-4463-a434-346230393965/prj404-view.webp</picture>
+        <description>XGIMI Lune 4K — ультракороткофокусный проектор DLP 4K UHD. Для установки у стены проверьте глубину тумбы с учётом разъёмов и зазор до экрана по монтажной схеме.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2200 ANSI лм</param>
+        <param name="Проекционное отношение">0,25:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="130913199727" available="false">
+        <name>Проектор Changhong Jenovox M3000 Pro C300</name>
+        <vendor>Changhong</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-changhong-jenovox-m3000-pro-c300</url>
+        <price>51200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3138-6131-4364-b331-336238303864/prj408-view.webp</picture>
+        <description>Changhong Jenovox M3000 Pro C300 — домашний проектор DLP Full HD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">800 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="761549607747" available="false">
+        <name>Проектор BYINTEK P19</name>
+        <vendor>BYINTEK</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-p19</url>
+        <price>24300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3039-6635-4632-a266-656134623136/prj411-view.webp</picture>
+        <description>BYINTEK P19 — портативный проектор DLP 854 × 480. Для показа мелкого текста сначала проверьте читаемость на нужной диагонали. Уменьшение размера кадра сделает сетку пикселей менее заметной.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">854 × 480</param>
+        <param name="Заявленный световой поток">350 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="429412892657" available="false">
+        <name>Проектор BYINTEK U70 Pro</name>
+        <vendor>BYINTEK</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-u70-pro</url>
+        <price>32900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6136-3233-4161-b361-643063303437/prj412-view.webp</picture>
+        <description>BYINTEK U70 Pro — портативный проектор DLP 960 × 540. Для показа мелкого текста сначала проверьте читаемость на нужной диагонали. Уменьшение размера кадра сделает сетку пикселей менее заметной.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">960 × 540</param>
+        <param name="Заявленный световой поток">400 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="506153781967" available="false">
+        <name>Проектор Xiaomi Mijia Laser Home 2400 1S</name>
+        <vendor>Xiaomi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-mijia-laser-home-2400-1s</url>
+        <price>93500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6136-3530-4037-b832-623964326434/prj413-view.webp</picture>
+        <description>Xiaomi Mijia Laser Home 2400 1S — домашний проектор DLP Full HD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">2400 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="553153890617" available="false">
+        <name>Проектор OBE X7D Pro</name>
+        <vendor>OBE</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-obe-x7d-pro</url>
+        <price>70700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3332-3438-4364-b062-363966636264/prj414-view.webp</picture>
+        <description>OBE X7D Pro — домашний проектор DLP Full HD. При выборе места для полки проверьте, где окажется центр объектива относительно экрана. Так удастся избежать сильной коррекции трапеции.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">2000 ANSI лм</param>
+      </offer>
+      <offer id="530308868957" available="false">
+        <name>Проектор OBE New X7D</name>
+        <vendor>OBE</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-obe-new-x7d</url>
+        <price>61200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6438-3366-4431-b463-396465323861/prj415-view.webp</picture>
+        <description>OBE New X7D — домашний проектор DLP Full HD. Для вечернего кино разметьте на стене ширину будущего экрана. Для 90″ это 199 см, для 110″ — 244 см при формате 16:9.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1200 ANSI лм</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="196643768567" available="false">
+        <name>Проектор OBE X6</name>
+        <vendor>OBE</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-obe-x6</url>
+        <price>53200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6333-6437-4564-a436-653135343166/prj416-view.webp</picture>
+        <description>OBE X6 — домашний проектор DLP Full HD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1300 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="450888520587" available="false">
+        <name>Проектор OBE H3</name>
+        <vendor>OBE</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-obe-h3</url>
+        <price>35200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6365-6462-4833-a634-663031383237/prj417-view.webp</picture>
+        <description>OBE H3 — домашний проектор DLP Full HD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">800 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="606567219447" available="false">
+        <name>Проектор OBE M3</name>
+        <vendor>OBE</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-obe-m3</url>
+        <price>29500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3861-6433-4437-a562-343734326433/prj418-view.webp</picture>
+        <description>OBE M3 — портативный проектор DLP 848 × 480. Для показа мелкого текста сначала проверьте читаемость на нужной диагонали. Уменьшение размера кадра сделает сетку пикселей менее заметной.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">848 × 480</param>
+        <param name="Заявленный световой поток">250 ANSI лм</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="780356299927" available="false">
+        <name>Проектор XGIMI RS Pro 3</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-rs-pro-3</url>
+        <price>152900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3534-3161-4632-b332-373238653735/prj419-view.webp</picture>
+        <description>XGIMI RS Pro 3 — домашний проектор DLP 4K UHD. Для вечернего кино разметьте на стене ширину будущего экрана. Для 90″ это 199 см, для 110″ — 244 см при формате 16:9.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="371118203877" available="false">
+        <name>Проектор XGIMI H5</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-h5</url>
+        <price>85500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3438-6332-4331-a439-383566336430/prj420-view.webp</picture>
+        <description>XGIMI H5 — домашний проектор DLP Full HD. Если планируете смотреть днём, проверьте засветку стены из окна до выбора диагонали. При том же световом потоке меньший кадр будет ярче.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">3300 ANSI лм</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="839525588167" available="false">
+        <name>Проектор XGIMI H6</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-h6</url>
+        <price>83600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6131-6165-4465-b231-386162393565/prj421-view.webp</picture>
+        <description>XGIMI H6 — домашний проектор DLP 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2200 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="549984583047" available="false">
+        <name>Проектор XGIMI H6 Pro</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-h6-pro</url>
+        <price>127400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6662-6435-4166-a566-633435303835/prj422-view.webp</picture>
+        <description>XGIMI H6 Pro — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">1920 CCB</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="259818469057" available="false">
+        <name>Проектор XGIMI Play</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-play</url>
+        <price>28900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6362-3238-4131-b037-303865356362/prj424-view.webp</picture>
+        <description>XGIMI Play — портативный проектор DLP Full HD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">800 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="285836071157" available="false">
+        <name>Проектор XGIMI H3S</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-h3s</url>
+        <price>70700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3137-3033-4433-b361-356163306136/prj425-view.webp</picture>
+        <description>XGIMI H3S — домашний проектор DLP Full HD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">2200 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="613597500947" available="false">
+        <name>Проектор Xiaomi Mijia Projector 2S</name>
+        <vendor>Xiaomi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-mijia-projector-2s</url>
+        <price>59400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6365-6131-4536-a239-656265396464/prj426-view.webp</picture>
+        <description>Xiaomi Mijia Projector 2S — домашний проектор DLP Full HD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">850 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">MIUI TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="392050330917" available="false">
+        <name>Проектор Dangbei D5X</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-d5x</url>
+        <price>47100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3562-3539-4063-b437-633961653966/prj427-view.webp</picture>
+        <description>Dangbei D5X — домашний проектор DLP Full HD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,92 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1100 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="387545924097" available="false">
+        <name>Проектор JMGO N1 Pro</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n1-pro</url>
+        <price>108500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6139-3062-4537-b633-393035303533/prj343-view.webp</picture>
+        <description>JMGO N1 Pro — домашний проектор DLP Full HD. Если планируете смотреть днём, проверьте засветку стены из окна до выбора диагонали. При том же световом потоке меньший кадр будет ярче.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="310688038667" available="false">
+        <name>Проектор JMGO J10S</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-j10s</url>
+        <price>80100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6164-3362-4763-a662-623031323235/prj430-view.webp</picture>
+        <description>JMGO J10S — домашний проектор DLP Full HD. При выборе места для полки проверьте, где окажется центр объектива относительно экрана. Так удастся избежать сильной коррекции трапеции.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">2400 ANSI лм</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="686575029987" available="false">
+        <name>Проектор JMGO V20S</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-v20s</url>
+        <price>125500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3635-3265-4564-b236-396432316334/prj431-view.webp</picture>
+        <description>JMGO V20S — домашний проектор DLP. Для вечернего кино разметьте на стене ширину будущего экрана. Для 90″ это 199 см, для 110″ — 244 см при формате 16:9.</description>
+        <param name="Технология">DLP</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="826595009407" available="false">
+        <name>Проектор JMGO O1 Pro</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-o1-pro</url>
+        <price>76400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3239-3262-4732-b839-363233666664/prj432-view.webp</picture>
+        <description>JMGO O1 Pro — ультракороткофокусный проектор DLP Full HD. Выбирая высоту тумбы, учтите вертикальное смещение картинки. Нижнюю кромку экрана лучше разметить до крепления.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1500 ANSI лм</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="896662533437" available="false">
+        <name>Проектор JMGO O1S</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-o1s</url>
+        <price>57600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3466-6437-4731-b832-636362626638/prj433-view.webp</picture>
+        <description>JMGO O1S — ультракороткофокусный проектор DLP Full HD. Для 100″ оставьте на стене 221 × 125 см. Отступ тумбы и высоту нижней кромки проверьте по схеме этой версии.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">450 CVIA лм</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="556758326487" available="false">
+        <name>Проектор Formovie Fengmi Laser Cinema 3 C3</name>
+        <vendor>Formovie</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-formovie-fengmi-laser-cinema-3-c3</url>
+        <price>143900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3761-6261-4134-a461-333566353332/prj394-view.webp</picture>
+        <description>Formovie Fengmi Laser Cinema 3 C3 — ультракороткофокусный проектор DLP 4K UHD. Для установки у стены проверьте глубину тумбы с учётом разъёмов и зазор до экрана по монтажной схеме.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2500 ANSI лм</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="598867705277" available="false">
+        <name>Проектор Changhong Jenovox M4000 Pro</name>
+        <vendor>Changhong</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-changhong-jenovox-m4000-pro</url>
+        <price>62900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3232-6433-4764-a432-386262363761/prj435-view.webp</picture>
+        <description>Changhong Jenovox M4000 Pro — домашний проектор DLP Full HD. Для вечернего кино разметьте на стене ширину будущего экрана. Для 90″ это 199 см, для 110″ — 244 см при формате 16:9.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">2000 ANSI лм</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="460498920657" available="false">
+        <name>Проектор Changhong CHiQ D6U</name>
+        <vendor>Changhong</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-changhong-chiq-d6u</url>
+        <price>141600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6662-3134-4762-a563-383564386637/prj316-view.webp</picture>
+        <description>Changhong CHiQ D6U — ультракороткофокусный проектор DLP 4K UHD. Для 100″ оставьте на стене 221 × 125 см. Отступ тумбы и высоту нижней кромки проверьте по схеме этой версии.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2100 ANSI лм</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="654720458717" available="false">
+        <name>Проектор Changhong CHiQ B8U</name>
+        <vendor>Changhong</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-changhong-chiq-b8u</url>
+        <price>206800</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6130-3832-4836-a639-633837393862/prj237-view.webp</picture>
+        <description>Changhong CHiQ B8U — ультракороткофокусный проектор DLP 4K UHD. Для установки у стены проверьте глубину тумбы с учётом разъёмов и зазор до экрана по монтажной схеме.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2300 ANSI лм</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="393384957967" available="false">
+        <name>Проектор Changhong Jenovox B7U Pro</name>
+        <vendor>Changhong</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-changhong-jenovox-b7u-pro</url>
+        <price>121400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3736-6131-4166-a236-633831663536/prj438-view.webp</picture>
+        <description>Changhong Jenovox B7U Pro — ультракороткофокусный проектор DLP 4K UHD. Выбирая высоту тумбы, учтите вертикальное смещение картинки. Нижнюю кромку экрана лучше разметить до крепления.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3700 ANSI лм</param>
+        <param name="Проекционное отношение">0,23:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="834002166177" available="false">
+        <name>Проектор Dangbei D5X Pro</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-d5x-pro</url>
+        <price>44200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3739-6134-4339-a362-636531383730/prj439-view.webp</picture>
+        <description>Dangbei D5X Pro — домашний проектор DLP Full HD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,92 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1250 CVIA лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+        <param name="Расчёт цены">По ориентиру в Китае на 23.12.2026, без доставки и ввоза</param>
+      </offer>
+      <offer id="306330741077" available="false">
+        <name>Проектор TouYinger G5</name>
+        <vendor>TouYinger</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-touyinger-g5</url>
+        <price>38600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3135-6661-4834-a539-376637653139/prj442-view.webp</picture>
+        <description>TouYinger G5 — портативный проектор Full HD. Аккумулятор на 15 000 мА·ч пригодится на выезде. Перед сеансом проверьте время работы в выбранном режиме яркости.</description>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Аккумулятор">15 000 мА·ч</param>
+      </offer>
+      <offer id="204139124817" available="false">
+        <name>Проектор JMGO N1S Infinity</name>
+        <vendor>JMGO</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n1s-infinity</url>
+        <price>137600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3861-3863-4530-a564-653565303364/prj444-view.webp</picture>
+        <description>JMGO N1S Infinity — домашний проектор 4K UHD. Если планируете смотреть днём, проверьте засветку стены из окна до выбора диагонали. При том же световом потоке меньший кадр будет ярче.</description>
+        <param name="Формат изображения">4K UHD</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="406794230627" available="false">
+        <name>Проектор Epson EF-15E</name>
+        <vendor>Epson</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-ef-15e</url>
+        <price>40400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6633-3137-4535-b265-323964373835/prj445-view.webp</picture>
+        <description>Epson EF-15E — домашний проектор 3LCD Full HD. Для экрана 16:9 на 100″ понадобится около 221 × 125 см. Перед монтажом проверьте запас места для кабелей.</description>
+        <param name="Технология">3LCD</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="305992689847" available="false">
+        <name>Проектор TouYinger UST01</name>
+        <vendor>TouYinger</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-touyinger-ust01</url>
+        <price>44900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6662-3134-4762-a563-383564386637/prj316-view.webp</picture>
+        <description>TouYinger UST01 — ультракороткофокусный проектор DLP Full HD. Для установки у стены проверьте глубину тумбы с учётом разъёмов и зазор до экрана по монтажной схеме.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1500 ANSI лм</param>
+        <param name="Проекционное отношение">0,24:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="483434763857" available="false">
+        <name>Проектор XGIMI RS30 Ultra Flagship Edition</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-rs30-ultra-flagship-edition</url>
+        <price>142100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3965-6139-4537-a636-613861666331/prj450-view.webp</picture>
+        <description>XGIMI RS30 Ultra Flagship Edition — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66–3,32 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">5000 CVIA лм</param>
+        <param name="Проекционное отношение">1,2–1,5:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="239511002257" available="false">
+        <name>Проектор XGIMI RS30 Ultra Max Flagship Edition</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-rs30-ultra-max-flagship-edition</url>
+        <price>174500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6531-6565-4134-a262-366565646133/prj451-view.webp</picture>
+        <description>XGIMI RS30 Ultra Max Flagship Edition — домашний проектор DLP 4K UHD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,92–3,65 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">5700 CVIA лм</param>
+        <param name="Проекционное отношение">1,2–1,5:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="230362087737" available="false">
+        <name>Проектор XGIMI RS30 Ultra Highlight</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-rs30-ultra-highlight</url>
+        <price>136700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3932-3766-4636-b032-376639343165/prj453-view.webp</picture>
+        <description>XGIMI RS30 Ultra Highlight — домашний проектор DLP 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39–2,99 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">5700 CVIA лм</param>
+        <param name="Проекционное отношение">1,2–1,5:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="618099950217" available="false">
+        <name>Проектор XGIMI X50 Ultra</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-x50-ultra</url>
+        <price>188900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6539-6464-4230-b861-353933626537/prj454-view.webp</picture>
+        <description>XGIMI X50 Ultra — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,17–4,43 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">5700 CVIA лм</param>
+        <param name="Проекционное отношение">0,98–2,0:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="678746099427" available="false">
+        <name>Проектор XGIMI X50 Ultra Max</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-x50-ultra-max</url>
+        <price>246500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3830-3030-4163-b730-343230613065/prj455-view.webp</picture>
+        <description>XGIMI X50 Ultra Max — домашний проектор DLP 4K UHD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,39–4,87 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">7000 CVIA лм</param>
+        <param name="Проекционное отношение">0,98–2,0:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="473535028077" available="false">
+        <name>Проектор XGIMI Z7X Laser Edition</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-z7x-laser-edition</url>
+        <price>48500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6463-3964-4130-b865-363432383639/prj456-view.webp</picture>
+        <description>XGIMI Z7X Laser Edition — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,17–2,88 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">1100 CVIA лм</param>
+        <param name="Проекционное отношение">0,98–1,3:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="405015856737" available="false">
+        <name>Проектор XGIMI Aura 3</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-aura-3</url>
+        <price>246500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3830-3831-4663-b337-326135373865/prj457-view.webp</picture>
+        <description>XGIMI Aura 3 — ультракороткофокусный проектор DLP 4K UHD. Для 100″ оставьте на стене 221 × 125 см. Отступ тумбы и высоту нижней кромки проверьте по схеме этой версии.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Проекционное отношение">0,16:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="142248378957" available="false">
+        <name>Проектор XGIMI Mira 4K</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-mira-4k</url>
+        <price>97100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3064-3834-4362-b730-666338303363/prj458-view.webp</picture>
+        <description>XGIMI Mira 4K — ультракороткофокусный проектор DLP 4K UHD. Для установки у стены проверьте глубину тумбы с учётом разъёмов и зазор до экрана по монтажной схеме.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2000 ISO лм</param>
+        <param name="Проекционное отношение">0,175:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="186199739667" available="false">
+        <name>Проектор XGIMI Mira 4K Pro</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-mira-4k-pro</url>
+        <price>118700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3164-3466-4463-b064-663638626464/prj289-view.webp</picture>
+        <description>XGIMI Mira 4K Pro — ультракороткофокусный проектор DLP 4K UHD. Выбирая высоту тумбы, учтите вертикальное смещение картинки. Нижнюю кромку экрана лучше разметить до крепления.</description>
+        <param name="Тип проекции">Ультракороткофокусная</param>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3000 ISO лм</param>
+        <param name="Проекционное отношение">0,175:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="679521545427" available="false">
+        <name>Проектор Dangbei X9 Ultra</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-x9-ultra</url>
+        <price>131300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6361-6130-4534-b763-313637363636/prj460-view.webp</picture>
+        <description>Dangbei X9 Ultra — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66–3,32 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">5600 CVIA лм</param>
+        <param name="Проекционное отношение">1,2–1,5:1</param>
+        <param name="Платформа версии">Dangbei AI OS</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="740365414277" available="false">
+        <name>Проектор Dangbei X9 Max</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-x9-max</url>
+        <price>116900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6235-3732-4563-a536-616338396261/prj461-view.webp</picture>
+        <description>Dangbei X9 Max — домашний проектор DLP 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39–2,99 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">4800 CVIA лм</param>
+        <param name="Проекционное отношение">1,2–1,5:1</param>
+        <param name="Платформа версии">Dangbei AI OS</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="755939158087" available="false">
+        <name>Проектор Optoma UHZ6168</name>
+        <vendor>Optoma</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-optoma-uhz6168</url>
+        <price>125900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6361-3266-4539-b063-356263626261/prj462-view.webp</picture>
+        <description>Optoma UHZ6168 — мультимедийный проектор DLP 4K UHD. При выборе места для полки проверьте, где окажется центр объектива относительно экрана. Так удастся избежать сильной коррекции трапеции.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">4000 ISO лм</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="316035187417" available="false">
+        <name>Проектор Optoma EL500EH</name>
+        <vendor>Optoma</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-optoma-el500eh</url>
+        <price>130400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3862-3937-4564-b462-393832646461/prj463-view.webp</picture>
+        <description>Optoma EL500EH — мультимедийный проектор DLP Full HD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 3,41–5,45 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">5000 ANSI лм</param>
+        <param name="Проекционное отношение">1,40–2,24:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="892449931897" available="false">
+        <name>Проектор Optoma UHZ768</name>
+        <vendor>Optoma</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-optoma-uhz768</url>
+        <price>161000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3239-3061-4361-a265-646465333566/prj464-view.webp</picture>
+        <description>Optoma UHZ768 — мультимедийный проектор DLP 4K UHD. Если планируете смотреть днём, проверьте засветку стены из окна до выбора диагонали. При том же световом потоке меньший кадр будет ярче.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3000 ISO лм</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="881887638487" available="false">
+        <name>Проектор Optoma W3350</name>
+        <vendor>Optoma</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-optoma-w3350</url>
+        <price>35900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3937-6534-4662-a432-633930636166/prj465-view.webp</picture>
+        <description>Optoma W3350 — мультимедийный проектор DLP WXGA. Для презентаций задайте на компьютере 1280 × 800 и проверьте читаемость мелкого шрифта с последнего ряда.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1280 × 800</param>
+        <param name="Заявленный световой поток">3800 ANSI лм</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="832540254777" available="false">
+        <name>Проектор Optoma X3430</name>
+        <vendor>Optoma</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-optoma-x3430</url>
+        <price>35000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3234-3037-4161-b361-623635306238/prj466-view.webp</picture>
+        <description>Optoma X3430 — мультимедийный проектор DLP XGA. Для презентаций задайте на компьютере 1024 × 768 и проверьте читаемость мелкого шрифта с последнего ряда.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1024 × 768</param>
+        <param name="Проекционное отношение">1,94–2,16:1</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="589454754497" available="false">
+        <name>Проектор Epson EF-17N</name>
+        <vendor>Epson</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-ef-17n</url>
+        <price>52100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6366-3234-4837-a461-323266333763/prj467-view.webp</picture>
+        <description>Epson EF-17N — домашний проектор 3LCD Full HD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 2,44 м без цифрового уменьшения.</description>
+        <param name="Технология">3LCD</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1000 ISO лм</param>
+        <param name="Проекционное отношение">1,0:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="310225008637" available="false">
+        <name>Проектор Valerion VisionMaster Plus 2</name>
+        <vendor>Valerion</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-valerion-visionmaster-plus-2</url>
+        <price>132200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6165-3265-4364-a661-646365616133/prj468-view.webp</picture>
+        <description>Valerion VisionMaster Plus 2 — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2000 ISO лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Google TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="308210234057" available="false">
+        <name>Проектор Valerion VisionMaster Pro 2</name>
+        <vendor>Valerion</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-valerion-visionmaster-pro-2</url>
+        <price>163700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3630-6637-4161-b265-336538643738/prj469-view.webp</picture>
+        <description>Valerion VisionMaster Pro 2 — домашний проектор DLP 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 1,79–2,99 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3000 ISO лм</param>
+        <param name="Проекционное отношение">0,9–1,5:1</param>
+        <param name="Платформа версии">Google TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">RGB-лазер</param>
+      </offer>
+      <offer id="854433950457" available="false">
+        <name>Проектор Dangbei U1</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-u1</url>
+        <price>53900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3261-3734-4238-a539-306166363861/prj470-view.webp</picture>
+        <description>Dangbei U1 — домашний проектор DLP Full HD. При выборе места для полки проверьте, где окажется центр объектива относительно экрана. Так удастся избежать сильной коррекции трапеции.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">1250 ANSI лм</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="759886757557" available="false">
+        <name>Проектор Dangbei X5S Pro</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-x5s-pro</url>
+        <price>98900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6166-3664-4631-a639-333634376365/prj471-view.webp</picture>
+        <description>Dangbei X5S Pro — домашний проектор DLP 4K UHD. Для 110″ в формате 16:9 от объектива до экрана нужно примерно 3,09 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Проекционное отношение">1,27:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="591859834717" available="false">
+        <name>Проектор Dangbei S7 Ultra Max</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-s7-ultra-max</url>
+        <price>210500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3032-6637-4239-b465-386534376239/prj472-view.webp</picture>
+        <description>Dangbei S7 Ultra Max — домашний проектор 4K UHD. Если планируете смотреть днём, проверьте засветку стены из окна до выбора диагонали. При том же световом потоке меньший кадр будет ярче.</description>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">5800 CVIA лм</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="721696500287" available="false">
+        <name>Проектор Dangbei X5 Pro</name>
+        <vendor>Dangbei</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-x5-pro</url>
+        <price>80900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3162-3839-4466-b961-313936643739/prj473-view.webp</picture>
+        <description>Dangbei X5 Pro — домашний проектор DLP 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,53 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Проекционное отношение">1,27:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="813893972647" available="false">
+        <name>Проектор Vidda C1S</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c1s</url>
+        <price>128600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3332-3438-4364-b062-363966636264/prj414-view.webp</picture>
+        <description>Vidda C1S — домашний проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 2,66 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">1600 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="634250826997" available="false">
+        <name>Проектор Vidda C1 Air</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c1-air</url>
+        <price>80200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6333-6437-4564-a436-653135343166/prj416-view.webp</picture>
+        <description>Vidda C1 Air — домашний проектор DLP 4K UHD. Если планируете смотреть днём, проверьте засветку стены из окна до выбора диагонали. При том же световом потоке меньший кадр будет ярче.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">1000 ANSI лм</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="510779116187" available="false">
+        <name>Проектор Vidda C2S</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c2s</url>
+        <price>71900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3035-6234-4230-a537-336532353437/prj477-view.webp</picture>
+        <description>Vidda C2S — домашний проектор DLP 4K UHD. Для 90″ в формате 16:9 от объектива до экрана нужно примерно 2,39 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3500 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="552701024227" available="false">
+        <name>Проектор ViewSonic LX700 Ultra RGB</name>
+        <vendor>ViewSonic</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-lx700-ultra-rgb</url>
+        <price>125900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6666-6136-4161-b162-386533313464/prj479-view.webp</picture>
+        <description>ViewSonic LX700 Ultra RGB — домашний проектор DLP 4K UHD. Для вечернего кино разметьте на стене ширину будущего экрана. Для 90″ это 199 см, для 110″ — 244 см при формате 16:9.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3500 ANSI лм</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="593297706347" available="false">
+        <name>Проектор Konka C1</name>
+        <vendor>Konka</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-konka-c1</url>
+        <price>7800</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3639-6565-4133-a665-326465333538/prj480-view.webp</picture>
+        <description>Konka C1 — домашний проектор Full HD. Если планируете смотреть днём, проверьте засветку стены из окна до выбора диагонали. При том же световом потоке меньший кадр будет ярче.</description>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Платформа версии">Android</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="483420451077" available="false">
+        <name>Проектор Konka C7</name>
+        <vendor>Konka</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-konka-c7</url>
+        <price>12300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6131-6165-4465-b231-386162393565/prj421-view.webp</picture>
+        <description>Konka C7 — домашний проектор Full HD. Для экрана 16:9 на 100″ понадобится около 221 × 125 см. Перед монтажом проверьте запас места для кабелей.</description>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+      </offer>
+      <offer id="724170464677" available="false">
+        <name>Проектор Konka H8</name>
+        <vendor>Konka</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-konka-h8</url>
+        <price>5500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3162-6263-4237-b331-373562656334/prj483-view.webp</picture>
+        <description>Konka H8 — домашний проектор Full HD. Для вечернего кино разметьте на стене ширину будущего экрана. Для 90″ это 199 см, для 110″ — 244 см при формате 16:9.</description>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+        <param name="Расчёт цены">По ориентиру в Китае на 23.12.2026, без доставки и ввоза</param>
+      </offer>
+      <offer id="138228373807" available="false">
+        <name>Проектор Optoma UHZ616</name>
+        <vendor>Optoma</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-optoma-uhz616</url>
+        <price>134900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3435-3437-4936-a263-646538656537/prj484-view.webp</picture>
+        <description>Optoma UHZ616 — мультимедийный проектор DLP 4K UHD. Для 100″ в формате 16:9 от объектива до экрана нужно примерно 3,10–4,96 м без цифрового уменьшения.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Проекционное отношение">1,40–2,24:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">Лазерный</param>
       </offer>
     </offers>
   </shop>
