@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-23T15:30:17+03:00">
+<yml_catalog date="2026-12-23T15:45:35+03:00">
   <shop>
     <name>CAIVVEI</name>
     <company>ИП Мирошкин Сергей Викторович</company>
@@ -4345,6 +4345,24 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Разъёмы">USB</param>
       </offer>
+      <offer id="846159908687" available="false">
+        <name>Проектор XGIMI MoGo 2 Pro New</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-mogo-2-pro-new</url>
+        <price>38600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6131-3262-4735-b638-386233373737/prj302-view.webp</picture>
+        <description>XGIMI MoGo 2 Pro New — портативный Full HD проектор с Google TV и двумя динамиками по 8 Вт. Для экрана 100″ оставьте примерно 2,66 м от объектива до стены.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">430 ISO лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Google TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+        <param name="Динамики">2 × 8 Вт</param>
+      </offer>
       <offer id="803208449027" available="false">
         <name>Проектор JMGO N5S Ultra Max Ultimate Edition</name>
         <vendor>JMGO</vendor>
@@ -4843,6 +4861,23 @@
         <param name="HDMI">Есть</param>
         <param name="Источник света">Лазерный</param>
       </offer>
+      <offer id="881728397767" available="false">
+        <name>Проектор Vidda C2 Ultra</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c2-ultra</url>
+        <price>107900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3035-6234-4230-a537-336532353437/prj477-view.webp</picture>
+        <description>Vidda C2 Ultra — лазерный 4K-проектор с оптическим зумом. Для картинки 100″ объектив можно разместить примерно в 1,99–3,32 м от стены. Уточните регион прошивки Vidda C2 Ultra перед обновлением.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Проекционное отношение">0,9–1,5:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Зум">Оптический</param>
+        <param name="Встроенная память">128 ГБ</param>
+      </offer>
       <offer id="110327852737" available="false">
         <name>Проектор Vidda C2 Pro</name>
         <vendor>Vidda</vendor>
@@ -4858,6 +4893,61 @@
         <param name="Проекционное отношение">0,9–1,5:1</param>
         <param name="Платформа версии">Android</param>
         <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="583538256917" available="false">
+        <name>Проектор Vidda C3 Ultra</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c3-ultra</url>
+        <price>125900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3431-6163-4631-b230-653335653737/prj359-view.webp</picture>
+        <description>Vidda C3 Ultra — лазерный 4K-проектор с оптическим зумом и 8 ГБ оперативной памяти в версии 2026 года. Чтобы получить диагональ 120″, отмерьте от экрана 2,39–3,98 м до объектива.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">3200 CVIA лм</param>
+        <param name="Проекционное отношение">0,9–1,5:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Зум">Оптический</param>
+        <param name="Память">8 / 128 ГБ</param>
+        <param name="Версия">Повышенная яркость, 2026</param>
+      </offer>
+      <offer id="209025690377" available="false">
+        <name>Проектор Vidda C3 Pro</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c3-pro</url>
+        <price>110600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3633-3139-4234-b435-353232346161/prj360-view.webp</picture>
+        <description>Vidda C3 Pro — лазерный 4K-проектор с оптическим зумом. В версии 2026 года на расстоянии 2,5 м от стены можно получить кадр шириной примерно 1,67–2,78 м.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">2800 CVIA лм</param>
+        <param name="Проекционное отношение">0,9–1,5:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Память">4 / 128 ГБ</param>
+        <param name="Версия">Повышенная яркость, 2026</param>
+      </offer>
+      <offer id="481718814297" available="false">
+        <name>Проектор Vidda M2 Pro Flagship Edition</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-m2-pro-flagship-edition</url>
+        <price>71900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6237-3638-4435-b562-316538323564/prj362-view.webp</picture>
+        <description>Vidda M2 Pro Flagship Edition — лазерный 4K-проектор для домашнего кино с оптическим зумом. Для экрана 90″ подойдёт расстояние около 1,99–2,59 м. У версии Silver отличается цвет корпуса.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">1800 CVIA лм</param>
+        <param name="Проекционное отношение">1,0–1,3:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Память">4 / 32 ГБ</param>
+        <param name="Версия">Flagship Edition 2026</param>
       </offer>
       <offer id="961234100467" available="false">
         <name>Проектор Vidda C5 Boundless Master</name>
@@ -5236,6 +5326,23 @@
         <param name="HDMI">Есть</param>
         <param name="Источник света">Лазерный</param>
       </offer>
+      <offer id="928167731387" available="false">
+        <name>Проектор Xiaomi Mijia Projector Youth Edition 2 MJTYYQCB02FM</name>
+        <vendor>Xiaomi</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-mijia-projector-youth-edition-2-mjtyyqcb02fm</url>
+        <price>37700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3164-6537-4338-a439-386666326162/prj395-view.webp</picture>
+        <description>Xiaomi Mijia Projector Youth Edition 2 MJTYYQCB02FM — компактный светодиодный проектор с разрешением Full HD. Для кадра шириной 2 м нужно примерно 2,4 м до стены. Перед установкой прошивки Xiaomi сверьте код MJTYYQCB02FM на корпусе.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">460 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Источник света">LED</param>
+        <param name="Код модели">MJTYYQCB02FM</param>
+      </offer>
       <offer id="148876622887" available="false">
         <name>Проектор Xiaomi Mi Smart Compact Projector M055MGN</name>
         <vendor>Xiaomi</vendor>
@@ -5353,6 +5460,23 @@
         <param name="Платформа версии">Android</param>
         <param name="HDMI">Есть</param>
         <param name="Источник света">Лазерный</param>
+      </offer>
+      <offer id="945704227527" available="false">
+        <name>Проектор XGIMI Z6X New</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-z6x-new</url>
+        <price>35900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3665-3163-4739-b936-313263346463/prj406-view.webp</picture>
+        <description>XGIMI Z6X New — тонкий Full HD проектор с LED-подсветкой и HDMI. Для экрана 80″ нужно около 2,13 м до стены. Перед обновлением XGIMI Z6X New уточните версию прошивки и язык меню.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">1920 × 1080</param>
+        <param name="Заявленный световой поток">800 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="HDMI">Есть</param>
+        <param name="Память">2 / 8 ГБ</param>
+        <param name="Источник света">LED</param>
       </offer>
       <offer id="130913199727" available="false">
         <name>Проектор Changhong Jenovox M3000 Pro C300</name>
@@ -5873,6 +5997,40 @@
         <param name="Платформа версии">Android TV</param>
         <param name="HDMI">Есть</param>
       </offer>
+      <offer id="168193638667" available="false">
+        <name>Проектор Vidda C2</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c2</url>
+        <price>62900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6132-3261-4461-b935-646365363230/prj327-view.webp</picture>
+        <description>Vidda C2 — лазерный проектор с форматом изображения 4K UHD. Если от стены до объектива 3 м, ширина изображения составит примерно 2,5 м. Сверьте регион поставки Vidda C2 и доступные приложения.</description>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">1700 ANSI лм</param>
+        <param name="Проекционное отношение">1,2:1</param>
+        <param name="Платформа версии">Android</param>
+        <param name="HDMI">Есть</param>
+        <param name="Память">4 / 32 ГБ</param>
+      </offer>
+      <offer id="722210502387" available="false">
+        <name>Проектор XGIMI RS30 Pro Flagship Edition</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-rs30-pro-flagship-edition</url>
+        <price>118700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6263-6633-4136-a338-616162323830/prj449-view.webp</picture>
+        <description>XGIMI RS30 Pro Flagship Edition — лазерный 4K-проектор с автоматической диафрагмой от f/2 до f/7. У Flagship Edition диафрагма закрывается сильнее, чем у Highlight. Это даёт больше возможностей уменьшить световой поток в затемнённой комнате.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">4500 CVIA лм</param>
+        <param name="Проекционное отношение">1,2–1,5:1</param>
+        <param name="Платформа версии">GMUI 6.0</param>
+        <param name="HDMI">Есть</param>
+        <param name="Диафрагма">f/2,0–f/7,0</param>
+        <param name="Память">3 / 64 ГБ</param>
+      </offer>
       <offer id="483434763857" available="false">
         <name>Проектор XGIMI RS30 Ultra Flagship Edition</name>
         <vendor>XGIMI</vendor>
@@ -5904,6 +6062,24 @@
         <param name="Проекционное отношение">1,2–1,5:1</param>
         <param name="Платформа версии">Android</param>
         <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="642427554357" available="false">
+        <name>Проектор XGIMI RS30 Pro Highlight</name>
+        <vendor>XGIMI</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-rs30-pro-highlight</url>
+        <price>106100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila3439-6562-4666-a232-666432326465/prj452-view.webp</picture>
+        <description>XGIMI RS30 Pro Highlight — лазерный 4K-проектор с автоматической диафрагмой от f/2 до f/5. Для просмотра на экране 100″ поставьте объектив примерно в 2,66–3,32 м от полотна.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">4500 CVIA лм</param>
+        <param name="Проекционное отношение">1,2–1,5:1</param>
+        <param name="Платформа версии">GMUI 6.0</param>
+        <param name="HDMI">Есть</param>
+        <param name="Диафрагма">f/2,0–f/5,0</param>
+        <param name="Память">3 / 64 ГБ</param>
       </offer>
       <offer id="230362087737" available="false">
         <name>Проектор XGIMI RS30 Ultra Highlight</name>
@@ -6261,6 +6437,21 @@
         <param name="Платформа версии">Android TV</param>
         <param name="HDMI">Есть</param>
       </offer>
+      <offer id="575902076517" available="false">
+        <name>Проектор Vidda C1</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c1</url>
+        <price>80900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6633-3530-4839-b035-623936626237/prj355-view.webp</picture>
+        <description>Vidda C1 — домашний DLP-проектор с форматом 4K UHD и 64 ГБ встроенной памяти. Для экрана 100″ потребуется участок стены шириной 2,21 м. Проверьте, какие приложения поддерживает прошивка Vidda C1.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">1350 ANSI лм</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="Память">4 / 64 ГБ</param>
+      </offer>
       <offer id="634250826997" available="false">
         <name>Проектор Vidda C1 Air</name>
         <vendor>Vidda</vendor>
@@ -6290,6 +6481,24 @@
         <param name="Заявленный световой поток">3500 ANSI лм</param>
         <param name="Проекционное отношение">1,2:1</param>
         <param name="HDMI">Есть</param>
+      </offer>
+      <offer id="210646761587" available="false">
+        <name>Проектор Vidda C3</name>
+        <vendor>Vidda</vendor>
+        <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c3</url>
+        <price>88100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tila6537-3330-4932-b832-303433313934/prj358-view.webp</picture>
+        <description>Vidda C3 — лазерный 4K-проектор с оптическим зумом. При диагонали 100″ расстояние от объектива до экрана можно менять примерно от 2,21 до 2,88 м.</description>
+        <param name="Технология">DLP</param>
+        <param name="Формат изображения">3840 × 2160</param>
+        <param name="Заявленный световой поток">1850 CVIA лм</param>
+        <param name="Проекционное отношение">1,0–1,3:1</param>
+        <param name="Платформа версии">Android TV</param>
+        <param name="HDMI">Есть</param>
+        <param name="Память">4 / 32 ГБ</param>
+        <param name="Зум">Оптический</param>
       </offer>
       <offer id="552701024227" available="false">
         <name>Проектор ViewSonic LX700 Ultra RGB</name>
