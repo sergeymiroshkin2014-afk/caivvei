@@ -1,9 +1,9 @@
-<?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-23T11:26+03:00">
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-23T11:36:04+03:00">
   <shop>
     <name>CAIVVEI</name>
     <company>ИП Мирошкин Сергей Викторович</company>
-    <url>https://caivvei.ru/</url>
+    <url>https://caivvei.ru</url>
     <currencies>
       <currency id="RUR" rate="1" />
     </currencies>
@@ -11,10 +11,9 @@
       <category id="1">Проекторы</category>
     </categories>
     <offers>
-      <offer id="PRJ-001-THUNDEAL-TD99W" available="false">
+      <offer id="904340290717" available="false">
         <name>Проектор ThundeaL TD99W</name>
         <vendor>ThundeaL</vendor>
-        <model>TD99W</model>
         <url>https://caivvei.ru/proektor-thundeal-td99w</url>
         <price>19600</price>
         <currencyId>RUR</currencyId>
@@ -29,10 +28,9 @@
         <param name="Разъёмы">HDMI, USB, аудиовыход 3,5 мм</param>
         <param name="Входной сигнал">До 4K с выводом в Full HD</param>
       </offer>
-      <offer id="PRJ-002-EVERYCOM-HQ11W" available="false">
+      <offer id="424430572357" available="false">
         <name>Проектор Everycom HQ11W</name>
         <vendor>Everycom</vendor>
-        <model>HQ11W</model>
         <url>https://caivvei.ru/proektor-everycom-hq11w</url>
         <price>16300</price>
         <currencyId>RUR</currencyId>
@@ -45,10 +43,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-003-HISENSE-M2-PRO" available="false">
+      <offer id="430585272587" available="false">
         <name>Проектор Hisense M2 Pro</name>
         <vendor>Hisense</vendor>
-        <model>M2 Pro</model>
         <url>https://caivvei.ru/proektor-hisense-m2-pro</url>
         <price>62900</price>
         <currencyId>RUR</currencyId>
@@ -62,10 +59,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-004-HISENSE-C3" available="false">
+      <offer id="793844540457" available="false">
         <name>Проектор Hisense C3</name>
         <vendor>Hisense</vendor>
-        <model>C3</model>
         <url>https://caivvei.ru/proektor-hisense-c3</url>
         <price>87200</price>
         <currencyId>RUR</currencyId>
@@ -79,10 +75,9 @@
         <param name="Система">VIDAA</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-005-TOUYINGER-Q13W" available="false">
+      <offer id="205026095587" available="false">
         <name>Проектор TouYinger Q13W</name>
         <vendor>TouYinger</vendor>
-        <model>Q13W</model>
         <url>https://caivvei.ru/proektor-touyinger-q13w</url>
         <price>19200</price>
         <currencyId>RUR</currencyId>
@@ -96,10 +91,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-006-XIAOMI-SMART-PROJECTOR-L1" available="false">
+      <offer id="676987381867" available="false">
         <name>Проектор Xiaomi Smart Projector L1</name>
         <vendor>Xiaomi</vendor>
-        <model>Smart Projector L1</model>
         <url>https://caivvei.ru/proektor-xiaomi-smart-projector-l1</url>
         <price>16100</price>
         <currencyId>RUR</currencyId>
@@ -112,10 +106,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-007-WANBO-X5-AIR" available="false">
+      <offer id="792692565937" available="false">
         <name>Проектор Wanbo X5 Air</name>
         <vendor>Wanbo</vendor>
-        <model>X5 Air</model>
         <url>https://caivvei.ru/proektor-wanbo-x5-air</url>
         <price>21500</price>
         <currencyId>RUR</currencyId>
@@ -129,10 +122,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-008-THUNDEAL-TD98-PRO" available="false">
+      <offer id="256306749997" available="false">
         <name>Проектор ThundeaL TD98 Pro</name>
         <vendor>ThundeaL</vendor>
-        <model>TD98 Pro</model>
         <url>https://caivvei.ru/proektor-thundeal-td98-pro</url>
         <price>15700</price>
         <currencyId>RUR</currencyId>
@@ -147,10 +139,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-009-WANBO-MOZART-1" available="false">
+      <offer id="859053946457" available="false">
         <name>Проектор Wanbo Mozart 1</name>
         <vendor>Wanbo</vendor>
-        <model>Mozart 1</model>
         <url>https://caivvei.ru/proektor-wanbo-mozart-1</url>
         <price>22400</price>
         <currencyId>RUR</currencyId>
@@ -164,10 +155,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-010-XGIMI-Z9X" available="false">
+      <offer id="453229630407" available="false">
         <name>Проектор XGIMI Z9X</name>
         <vendor>XGIMI</vendor>
-        <model>Z9X</model>
         <url>https://caivvei.ru/proektor-xgimi-z9x</url>
         <price>42800</price>
         <currencyId>RUR</currencyId>
@@ -178,10 +168,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-011-FLIXTONE-D10S" available="false">
+      <offer id="148740927797" available="false">
         <name>Проектор FlixTone D10S</name>
         <vendor>FlixTone</vendor>
-        <model>D10S</model>
         <url>https://caivvei.ru/proektor-flixtone-d10s</url>
         <price>19500</price>
         <currencyId>RUR</currencyId>
@@ -196,10 +185,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-012-WANBO-CUBE-2-PRO" available="false">
+      <offer id="488699643977" available="false">
         <name>Проектор Wanbo Cube 2 Pro</name>
         <vendor>Wanbo</vendor>
-        <model>Cube 2 Pro</model>
         <url>https://caivvei.ru/proektor-wanbo-cube-2-pro</url>
         <price>13400</price>
         <currencyId>RUR</currencyId>
@@ -215,10 +203,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-013-YOSHOOT-Y05" available="false">
+      <offer id="343670689297" available="false">
         <name>Проектор Yoshoot Y05</name>
         <vendor>Yoshoot</vendor>
-        <model>Y05</model>
         <url>https://caivvei.ru/proektor-yoshoot-y05</url>
         <price>2300</price>
         <currencyId>RUR</currencyId>
@@ -231,10 +218,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-014-XGIMI-Z7X" available="false">
+      <offer id="243495832297" available="false">
         <name>Проектор XGIMI Z7X</name>
         <vendor>XGIMI</vendor>
-        <model>Z7X</model>
         <url>https://caivvei.ru/proektor-xgimi-z7x</url>
         <price>23900</price>
         <currencyId>RUR</currencyId>
@@ -246,10 +232,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-015-DELTIMA-A10" available="false">
+      <offer id="698574284957" available="false">
         <name>Проектор Deltima A10</name>
         <vendor>Deltima</vendor>
-        <model>A10</model>
         <url>https://caivvei.ru/proektor-deltima-a10</url>
         <price>4900</price>
         <currencyId>RUR</currencyId>
@@ -259,10 +244,9 @@
         <param name="Разрешение">1280 × 720</param>
         <param name="Технология">1LCD</param>
       </offer>
-      <offer id="PRJ-016-WANBO-X7-PRO-MAX" available="false">
+      <offer id="381204105987" available="false">
         <name>Проектор Wanbo X7 Pro Max</name>
         <vendor>Wanbo</vendor>
-        <model>X7 Pro Max</model>
         <url>https://caivvei.ru/proektor-wanbo-x7-pro-max</url>
         <price>43100</price>
         <currencyId>RUR</currencyId>
@@ -275,10 +259,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-017-WANBO-T2-MAX" available="false">
+      <offer id="668444738477" available="false">
         <name>Проектор Wanbo T2 Max</name>
         <vendor>Wanbo</vendor>
-        <model>T2 Max</model>
         <url>https://caivvei.ru/proektor-wanbo-t2-max</url>
         <price>13600</price>
         <currencyId>RUR</currencyId>
@@ -288,10 +271,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-018-HISENSE-PX3SE-PRO" available="false">
+      <offer id="420489041207" available="false">
         <name>Проектор Hisense PX3SE Pro</name>
         <vendor>Hisense</vendor>
-        <model>PX3SE Pro</model>
         <url>https://caivvei.ru/proektor-hisense-px3se-pro</url>
         <price>110600</price>
         <currencyId>RUR</currencyId>
@@ -306,10 +288,9 @@
         <param name="Система">VIDAA</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-019-QUORO-A8" available="false">
+      <offer id="701433055307" available="false">
         <name>Проектор QUORO A8</name>
         <vendor>QUORO</vendor>
-        <model>A8</model>
         <url>https://caivvei.ru/proektor-quoro-a8</url>
         <price>28000</price>
         <currencyId>RUR</currencyId>
@@ -323,10 +304,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-020-ACER-BS-114" available="false">
+      <offer id="893404564037" available="false">
         <name>Проектор Acer BS-114</name>
         <vendor>Acer</vendor>
-        <model>BS-114</model>
         <url>https://caivvei.ru/proektor-acer-bs-114</url>
         <price>38200</price>
         <currencyId>RUR</currencyId>
@@ -338,10 +318,9 @@
         <param name="Разъёмы">USB</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-021-HISENSE-C3-ULTRA" available="false">
+      <offer id="883109625767" available="false">
         <name>Проектор Hisense C3 Ultra</name>
         <vendor>Hisense</vendor>
-        <model>C3 Ultra</model>
         <url>https://caivvei.ru/proektor-hisense-c3-ultra</url>
         <price>155600</price>
         <currencyId>RUR</currencyId>
@@ -353,10 +332,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-022-HISENSE-PT1" available="false">
+      <offer id="760751482067" available="false">
         <name>Проектор Hisense PT1</name>
         <vendor>Hisense</vendor>
-        <model>PT1</model>
         <url>https://caivvei.ru/proektor-hisense-pt1</url>
         <price>105200</price>
         <currencyId>RUR</currencyId>
@@ -369,10 +347,9 @@
         <param name="Беспроводная связь">Bluetooth</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-023-WANBO-MOZART-1-PRO" available="false">
+      <offer id="556132323137" available="false">
         <name>Проектор Wanbo Mozart 1 Pro</name>
         <vendor>Wanbo</vendor>
-        <model>Mozart 1 Pro</model>
         <url>https://caivvei.ru/proektor-wanbo-mozart-1-pro</url>
         <price>29600</price>
         <currencyId>RUR</currencyId>
@@ -388,10 +365,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-024-XIAOMI-SMART-PROJECTOR-L1-PRO" available="false">
+      <offer id="305619010377" available="false">
         <name>Проектор Xiaomi Smart Projector L1 Pro</name>
         <vendor>Xiaomi</vendor>
-        <model>Smart Projector L1 Pro</model>
         <url>https://caivvei.ru/proektor-xiaomi-smart-projector-l1-pro</url>
         <price>23300</price>
         <currencyId>RUR</currencyId>
@@ -404,10 +380,9 @@
         <param name="Система">Google TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-025-UMIIO-Q1" available="false">
+      <offer id="594827833117" available="false">
         <name>Проектор Umiio Q1</name>
         <vendor>Umiio</vendor>
-        <model>Q1</model>
         <url>https://caivvei.ru/proektor-umiio-q1</url>
         <price>5800</price>
         <currencyId>RUR</currencyId>
@@ -418,10 +393,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-026-WANBO-X5-PRO" available="false">
+      <offer id="545364336327" available="false">
         <name>Проектор Wanbo X5 Pro</name>
         <vendor>Wanbo</vendor>
-        <model>X5 Pro</model>
         <url>https://caivvei.ru/proektor-wanbo-x5-pro</url>
         <price>28700</price>
         <currencyId>RUR</currencyId>
@@ -437,10 +411,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-027-WANBO-T6-MAX" available="false">
+      <offer id="833202407257" available="false">
         <name>Проектор Wanbo T6 Max</name>
         <vendor>Wanbo</vendor>
-        <model>T6 Max</model>
         <url>https://caivvei.ru/proektor-wanbo-t6-max</url>
         <price>22400</price>
         <currencyId>RUR</currencyId>
@@ -450,10 +423,9 @@
         <param name="Технология">LCD</param>
         <param name="Беспроводная связь">Wi-Fi</param>
       </offer>
-      <offer id="PRJ-028-ARMELONA-AR-DY001" available="false">
+      <offer id="858766363687" available="false">
         <name>Проектор Armelona AR-DY001</name>
         <vendor>Armelona</vendor>
-        <model>AR-DY001</model>
         <url>https://caivvei.ru/proektor-armelona-ar-dy001</url>
         <price>8300</price>
         <currencyId>RUR</currencyId>
@@ -463,10 +435,9 @@
         <param name="Система">Android</param>
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
       </offer>
-      <offer id="PRJ-029-UMIIO-A007" available="false">
+      <offer id="894703873527" available="false">
         <name>Проектор Umiio A007</name>
         <vendor>Umiio</vendor>
-        <model>A007</model>
         <url>https://caivvei.ru/proektor-umiio-a007</url>
         <price>6600</price>
         <currencyId>RUR</currencyId>
@@ -477,10 +448,9 @@
         <param name="Класс">Портативный</param>
         <param name="Назначение">Домашний кинотеатр</param>
       </offer>
-      <offer id="PRJ-030-THUNDEAL-TD95W" available="false">
+      <offer id="613942866997" available="false">
         <name>Проектор ThundeaL TD95W</name>
         <vendor>ThundeaL</vendor>
-        <model>TD95W</model>
         <url>https://caivvei.ru/proektor-thundeal-td95w</url>
         <price>9200</price>
         <currencyId>RUR</currencyId>
@@ -493,10 +463,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-031-WANBO-VALI-1-PRO" available="false">
+      <offer id="751043395097" available="false">
         <name>Проектор Wanbo Vali 1 Pro</name>
         <vendor>Wanbo</vendor>
-        <model>Vali 1 Pro</model>
         <url>https://caivvei.ru/proektor-wanbo-vali-1-pro</url>
         <price>20600</price>
         <currencyId>RUR</currencyId>
@@ -511,10 +480,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-032-ACER-H6541" available="false">
+      <offer id="355749894687" available="false">
         <name>Проектор Acer H6541</name>
         <vendor>Acer</vendor>
-        <model>H6541</model>
         <url>https://caivvei.ru/proektor-acer-h6541</url>
         <price>57500</price>
         <currencyId>RUR</currencyId>
@@ -525,10 +493,9 @@
         <param name="Технология">DLP</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-033-EVERYCOM-CUBELITE-ULTRA" available="false">
+      <offer id="450725710517" available="false">
         <name>Проектор Everycom CubeLite Ultra</name>
         <vendor>Everycom</vendor>
-        <model>CubeLite Ultra</model>
         <url>https://caivvei.ru/proektor-everycom-cubelite-ultra</url>
         <price>20700</price>
         <currencyId>RUR</currencyId>
@@ -542,10 +509,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-034-CACTUS-CS-U2" available="false">
+      <offer id="364791724127" available="false">
         <name>Проектор Cactus CS-U2</name>
         <vendor>Cactus</vendor>
-        <model>CS-U2</model>
         <url>https://caivvei.ru/proektor-cactus-cs-u2</url>
         <price>54100</price>
         <currencyId>RUR</currencyId>
@@ -559,10 +525,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-035-UMIIO-Q2" available="false">
+      <offer id="911067828317" available="false">
         <name>Проектор Umiio Q2</name>
         <vendor>Umiio</vendor>
-        <model>Q2</model>
         <url>https://caivvei.ru/proektor-umiio-q2</url>
         <price>6700</price>
         <currencyId>RUR</currencyId>
@@ -575,10 +540,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-036-JMGO-N5S-ULTRA-MAX" available="false">
+      <offer id="228704337997" available="false">
         <name>Проектор JMGO N5S Ultra Max</name>
         <vendor>JMGO</vendor>
-        <model>N5S Ultra Max</model>
         <url>https://caivvei.ru/proektor-jmgo-n5s-ultra-max</url>
         <price>92300</price>
         <currencyId>RUR</currencyId>
@@ -589,10 +553,9 @@
         <param name="Технология">DLP</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-037-UMIIO-A008" available="false">
+      <offer id="571894313257" available="false">
         <name>Проектор Umiio A008</name>
         <vendor>Umiio</vendor>
-        <model>A008</model>
         <url>https://caivvei.ru/proektor-umiio-a008</url>
         <price>7500</price>
         <currencyId>RUR</currencyId>
@@ -606,10 +569,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-038-HISENSE-L9Q" available="false">
+      <offer id="122593763057" available="false">
         <name>Проектор Hisense L9Q</name>
         <vendor>Hisense</vendor>
-        <model>L9Q</model>
         <url>https://caivvei.ru/proektor-hisense-l9q</url>
         <price>207000</price>
         <currencyId>RUR</currencyId>
@@ -623,10 +585,9 @@
         <param name="Система">VIDAA</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-039-THUNDEAL-TD95-MAX" available="false">
+      <offer id="855761717107" available="false">
         <name>Проектор ThundeaL TD95 Max</name>
         <vendor>ThundeaL</vendor>
-        <model>TD95 Max</model>
         <url>https://caivvei.ru/proektor-thundeal-td95-max</url>
         <price>11100</price>
         <currencyId>RUR</currencyId>
@@ -639,10 +600,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-040-HISENSE-C2-ULTRA" available="false">
+      <offer id="989616481777" available="false">
         <name>Проектор Hisense C2 Ultra</name>
         <vendor>Hisense</vendor>
-        <model>C2 Ultra</model>
         <url>https://caivvei.ru/proektor-hisense-c2-ultra</url>
         <price>116000</price>
         <currencyId>RUR</currencyId>
@@ -656,10 +616,9 @@
         <param name="Система">VIDAA</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-041-FORMOVIE-S5" available="false">
+      <offer id="250172909807" available="false">
         <name>Проектор Formovie S5</name>
         <vendor>Formovie</vendor>
-        <model>S5</model>
         <url>https://caivvei.ru/proektor-formovie-s5</url>
         <price>23600</price>
         <currencyId>RUR</currencyId>
@@ -673,10 +632,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-042-UMIIO-U10" available="false">
+      <offer id="578138768787" available="false">
         <name>Проектор Umiio U10</name>
         <vendor>Umiio</vendor>
-        <model>U10</model>
         <url>https://caivvei.ru/proektor-umiio-u10</url>
         <price>12500</price>
         <currencyId>RUR</currencyId>
@@ -686,10 +644,9 @@
         <param name="Беспроводная связь">Bluetooth</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-043-THUNDEAL-TD80W" available="false">
+      <offer id="897919162917" available="false">
         <name>Проектор ThundeaL TD80W</name>
         <vendor>ThundeaL</vendor>
-        <model>TD80W</model>
         <url>https://caivvei.ru/proektor-thundeal-td80w</url>
         <price>3900</price>
         <currencyId>RUR</currencyId>
@@ -703,10 +660,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-044-WANBO-TOGO-PRO" available="false">
+      <offer id="767847307487" available="false">
         <name>Проектор Wanbo Togo Pro</name>
         <vendor>Wanbo</vendor>
-        <model>Togo Pro</model>
         <url>https://caivvei.ru/proektor-wanbo-togo-pro</url>
         <price>16500</price>
         <currencyId>RUR</currencyId>
@@ -722,10 +678,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-045-WANBO-VALI-1" available="false">
+      <offer id="600981979407" available="false">
         <name>Проектор Wanbo Vali 1</name>
         <vendor>Wanbo</vendor>
-        <model>Vali 1</model>
         <url>https://caivvei.ru/proektor-wanbo-vali-1</url>
         <price>18800</price>
         <currencyId>RUR</currencyId>
@@ -741,10 +696,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-046-MAGCUBIC-HY350-MAX" available="false">
+      <offer id="447007440517" available="false">
         <name>Проектор Magcubic HY350 Max</name>
         <vendor>Magcubic</vendor>
-        <model>HY350 Max</model>
         <url>https://caivvei.ru/proektor-magcubic-hy350-max</url>
         <price>10100</price>
         <currencyId>RUR</currencyId>
@@ -757,10 +711,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-047-WANBO-CUBE-1" available="false">
+      <offer id="441820325487" available="false">
         <name>Проектор Wanbo Cube 1</name>
         <vendor>Wanbo</vendor>
-        <model>Cube 1</model>
         <url>https://caivvei.ru/proektor-wanbo-cube-1</url>
         <price>8300</price>
         <currencyId>RUR</currencyId>
@@ -776,10 +729,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-048-UMIIO-P860" available="false">
+      <offer id="835614456417" available="false">
         <name>Проектор Umiio P860</name>
         <vendor>Umiio</vendor>
-        <model>P860</model>
         <url>https://caivvei.ru/proektor-umiio-p860</url>
         <price>4800</price>
         <currencyId>RUR</currencyId>
@@ -792,10 +744,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-049-PROGAGA-PG380" available="false">
+      <offer id="620114046247" available="false">
         <name>Проектор PROGAGA PG380</name>
         <vendor>PROGAGA</vendor>
-        <model>PG380</model>
         <url>https://caivvei.ru/proektor-progaga-pg380</url>
         <price>5600</price>
         <currencyId>RUR</currencyId>
@@ -806,10 +757,9 @@
         <param name="Система">Android</param>
         <param name="Питание">100–240 В</param>
       </offer>
-      <offer id="PRJ-050-BOOK-X-A10" available="false">
+      <offer id="764159785757" available="false">
         <name>Проектор Book X A10</name>
         <vendor>Book X</vendor>
-        <model>A10</model>
         <url>https://caivvei.ru/proektor-book-x-a10</url>
         <price>10700</price>
         <currencyId>RUR</currencyId>
@@ -819,10 +769,9 @@
         <param name="Wi-Fi">Есть</param>
         <param name="Bluetooth">Есть</param>
       </offer>
-      <offer id="PRJ-051-ACER-BS-314P" available="false">
+      <offer id="488699378657" available="false">
         <name>Проектор Acer BS-314P</name>
         <vendor>Acer</vendor>
-        <model>BS-314P</model>
         <url>https://caivvei.ru/proektor-acer-bs-314p</url>
         <price>41300</price>
         <currencyId>RUR</currencyId>
@@ -833,10 +782,9 @@
         <param name="Технология">DLP</param>
         <param name="Разъёмы">2 × HDMI</param>
       </offer>
-      <offer id="PRJ-052-ROMBICA-MULTIVERSE-M2" available="false">
+      <offer id="843029062917" available="false">
         <name>Проектор Rombica Multiverse M2</name>
         <vendor>Rombica</vendor>
-        <model>Multiverse M2</model>
         <url>https://caivvei.ru/proektor-rombica-multiverse-m2</url>
         <price>18800</price>
         <currencyId>RUR</currencyId>
@@ -848,10 +796,9 @@
         <param name="Система">Android</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-053-THUNDEAL-TD98-MINI" available="false">
+      <offer id="281300128527" available="false">
         <name>Проектор ThundeaL TD98 Mini</name>
         <vendor>ThundeaL</vendor>
-        <model>TD98 Mini</model>
         <url>https://caivvei.ru/proektor-thundeal-td98-mini</url>
         <price>9600</price>
         <currencyId>RUR</currencyId>
@@ -863,10 +810,9 @@
         <param name="Источник света">LED</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-054-HISENSE-PX4-PRO" available="false">
+      <offer id="807755232707" available="false">
         <name>Проектор Hisense PX4-Pro</name>
         <vendor>Hisense</vendor>
-        <model>PX4-Pro</model>
         <url>https://caivvei.ru/proektor-hisense-px4-pro</url>
         <price>152000</price>
         <currencyId>RUR</currencyId>
@@ -879,10 +825,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">VIDAA</param>
       </offer>
-      <offer id="PRJ-055-INFOCUS-IN114-AA" available="false">
+      <offer id="612091267497" available="false">
         <name>Проектор InFocus IN114.AA</name>
         <vendor>InFocus</vendor>
-        <model>IN114.AA</model>
         <url>https://caivvei.ru/proektor-infocus-in114-aa</url>
         <price>28200</price>
         <currencyId>RUR</currencyId>
@@ -894,10 +839,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-056-FRBBY-P20-PRO" available="false">
+      <offer id="200002634697" available="false">
         <name>Проектор FRBBY P20 Pro</name>
         <vendor>FRBBY</vendor>
-        <model>P20 Pro</model>
         <url>https://caivvei.ru/proektor-frbby-p20-pro</url>
         <price>7100</price>
         <currencyId>RUR</currencyId>
@@ -909,10 +853,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-057-UMIIO-U8-PRO" available="false">
+      <offer id="185939971577" available="false">
         <name>Проектор Umiio U8 Pro</name>
         <vendor>Umiio</vendor>
-        <model>U8 Pro</model>
         <url>https://caivvei.ru/proektor-umiio-u8-pro</url>
         <price>13900</price>
         <currencyId>RUR</currencyId>
@@ -928,10 +871,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-058-INFOCUS-IN0028SL" available="false">
+      <offer id="699603804987" available="false">
         <name>Проектор InFocus IN0028SL</name>
         <vendor>InFocus</vendor>
-        <model>IN0028SL</model>
         <url>https://caivvei.ru/proektor-infocus-in0028sl</url>
         <price>53800</price>
         <currencyId>RUR</currencyId>
@@ -945,10 +887,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-059-WANBO-T2-MAX-NEW" available="false">
+      <offer id="311515094147" available="false">
         <name>Проектор Wanbo T2 Max New</name>
         <vendor>Wanbo</vendor>
-        <model>T2 Max New</model>
         <url>https://caivvei.ru/proektor-wanbo-t2-max-new</url>
         <price>15200</price>
         <currencyId>RUR</currencyId>
@@ -962,10 +903,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-060-DANGBEI-DBOX02-PRO" available="false">
+      <offer id="657350355197" available="false">
         <name>Проектор Dangbei DBOX02 Pro</name>
         <vendor>Dangbei</vendor>
-        <model>DBOX02 Pro</model>
         <url>https://caivvei.ru/proektor-dangbei-dbox02-pro</url>
         <price>78800</price>
         <currencyId>RUR</currencyId>
@@ -978,10 +918,9 @@
         <param name="Система">Google TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-062-FORMOVIE-X5-PRO" available="false">
+      <offer id="251420981527" available="false">
         <name>Проектор Formovie X5 Pro</name>
         <vendor>Formovie</vendor>
-        <model>X5 Pro</model>
         <url>https://caivvei.ru/proektor-formovie-x5-pro</url>
         <price>85800</price>
         <currencyId>RUR</currencyId>
@@ -994,10 +933,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-063-CACTUS-CS-X1" available="false">
+      <offer id="122279856917" available="false">
         <name>Проектор Cactus CS-X1</name>
         <vendor>Cactus</vendor>
-        <model>CS-X1</model>
         <url>https://caivvei.ru/proektor-cactus-cs-x1</url>
         <price>35300</price>
         <currencyId>RUR</currencyId>
@@ -1010,10 +948,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-064-INFOCUS-IN0004SL" available="false">
+      <offer id="642331353227" available="false">
         <name>Проектор InFocus IN0004SL</name>
         <vendor>InFocus</vendor>
-        <model>IN0004SL</model>
         <url>https://caivvei.ru/proektor-infocus-in0004sl</url>
         <price>31700</price>
         <currencyId>RUR</currencyId>
@@ -1025,10 +962,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-065-VIDDA-C5-PRO-MAX" available="false">
+      <offer id="271070955047" available="false">
         <name>Проектор Vidda C5 Pro Max</name>
         <vendor>Vidda</vendor>
-        <model>C5 Pro Max</model>
         <url>https://caivvei.ru/proektor-vidda-c5-pro-max</url>
         <price>70000</price>
         <currencyId>RUR</currencyId>
@@ -1040,10 +976,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-066-REDMI-PROJECTOR-5-PRO" available="false">
+      <offer id="649580775617" available="false">
         <name>Проектор Redmi Projector 5 Pro</name>
         <vendor>Redmi</vendor>
-        <model>Projector 5 Pro</model>
         <url>https://caivvei.ru/proektor-redmi-projector-5-pro</url>
         <price>54300</price>
         <currencyId>RUR</currencyId>
@@ -1056,10 +991,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Фокусировка">Автоматическая</param>
       </offer>
-      <offer id="PRJ-067-ACER-BS-014" available="false">
+      <offer id="437640417767" available="false">
         <name>Проектор Acer BS-014</name>
         <vendor>Acer</vendor>
-        <model>BS-014</model>
         <url>https://caivvei.ru/proektor-acer-bs-014</url>
         <price>34400</price>
         <currencyId>RUR</currencyId>
@@ -1071,10 +1005,9 @@
         <param name="Разъёмы">USB</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-068-THUNDEAL-TD98W" available="false">
+      <offer id="361854687147" available="false">
         <name>Проектор ThundeaL TD98W</name>
         <vendor>ThundeaL</vendor>
-        <model>TD98W</model>
         <url>https://caivvei.ru/proektor-thundeal-td98w</url>
         <price>14100</price>
         <currencyId>RUR</currencyId>
@@ -1087,10 +1020,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-069-BYINTEK-T5" available="false">
+      <offer id="788587057157" available="false">
         <name>Проектор BYINTEK T5</name>
         <vendor>BYINTEK</vendor>
-        <model>T5</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-t5</url>
         <price>16200</price>
         <currencyId>RUR</currencyId>
@@ -1103,10 +1035,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-070-ROMBICA-MULTIVERSE-M3" available="false">
+      <offer id="559318685657" available="false">
         <name>Проектор Rombica Multiverse M3</name>
         <vendor>Rombica</vendor>
-        <model>Multiverse M3</model>
         <url>https://caivvei.ru/proektor-rombica-multiverse-m3</url>
         <price>21500</price>
         <currencyId>RUR</currencyId>
@@ -1118,10 +1049,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-071-THUNDEAL-TDA7W" available="false">
+      <offer id="150684503597" available="false">
         <name>Проектор ThundeaL TDA7W</name>
         <vendor>ThundeaL</vendor>
-        <model>TDA7W</model>
         <url>https://caivvei.ru/proektor-thundeal-tda7w</url>
         <price>16400</price>
         <currencyId>RUR</currencyId>
@@ -1134,10 +1064,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-072-CACTUS-CS-PRO-03WT" available="false">
+      <offer id="395117306037" available="false">
         <name>Проектор Cactus CS-PRO.03WT</name>
         <vendor>Cactus</vendor>
-        <model>CS-PRO.03WT</model>
         <url>https://caivvei.ru/proektor-cactus-cs-pro-03wt</url>
         <price>15300</price>
         <currencyId>RUR</currencyId>
@@ -1150,10 +1079,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-073-THUNDEAL-TD99-MINI" available="false">
+      <offer id="128896350257" available="false">
         <name>Проектор ThundeaL TD99 Mini</name>
         <vendor>ThundeaL</vendor>
-        <model>TD99 Mini</model>
         <url>https://caivvei.ru/proektor-thundeal-td99-mini</url>
         <price>14600</price>
         <currencyId>RUR</currencyId>
@@ -1167,10 +1095,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-074-EVERYCOM-CUBELITE-MAX" available="false">
+      <offer id="279568014487" available="false">
         <name>Проектор Everycom CubeLite Max</name>
         <vendor>Everycom</vendor>
-        <model>CubeLite Max</model>
         <url>https://caivvei.ru/proektor-everycom-cubelite-max</url>
         <price>26900</price>
         <currencyId>RUR</currencyId>
@@ -1182,10 +1109,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Разъёмы">HDMI, USB, Ethernet</param>
       </offer>
-      <offer id="PRJ-075-JMGO-N1-AIR" available="false">
+      <offer id="470286643637" available="false">
         <name>Проектор JMGO N1 Air</name>
         <vendor>JMGO</vendor>
-        <model>N1 Air</model>
         <url>https://caivvei.ru/proektor-jmgo-n1-air</url>
         <price>29000</price>
         <currencyId>RUR</currencyId>
@@ -1196,10 +1122,9 @@
         <param name="Технология">DLP</param>
         <param name="Разъёмы">HDMI, USB</param>
       </offer>
-      <offer id="PRJ-076-BENQ-MX560" available="false">
+      <offer id="234613679217" available="false">
         <name>Проектор BenQ MX560</name>
         <vendor>BenQ</vendor>
-        <model>MX560</model>
         <url>https://caivvei.ru/proektor-benq-mx560</url>
         <price>24500</price>
         <currencyId>RUR</currencyId>
@@ -1213,10 +1138,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-077-XNANO-X3" available="false">
+      <offer id="272314766247" available="false">
         <name>Проектор Xnano X3</name>
         <vendor>Xnano</vendor>
-        <model>X3</model>
         <url>https://caivvei.ru/proektor-xnano-x3</url>
         <price>4000</price>
         <currencyId>RUR</currencyId>
@@ -1229,10 +1153,9 @@
         <param name="Разъёмы">HDMI, USB, RJ-45</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-078-VIDDA-C5-PRO" available="false">
+      <offer id="289167759587" available="false">
         <name>Проектор Vidda C5 Pro</name>
         <vendor>Vidda</vendor>
-        <model>C5 Pro</model>
         <url>https://caivvei.ru/proektor-vidda-c5-pro</url>
         <price>58600</price>
         <currencyId>RUR</currencyId>
@@ -1243,10 +1166,9 @@
         <param name="Технология">DLP</param>
         <param name="Беспроводная связь">Wi-Fi</param>
       </offer>
-      <offer id="PRJ-079-WANBO-MOZART-1-PRO-NEW" available="false">
+      <offer id="369089009247" available="false">
         <name>Проектор Wanbo Mozart 1 Pro New</name>
         <vendor>Wanbo</vendor>
-        <model>Mozart 1 Pro New</model>
         <url>https://caivvei.ru/proektor-wanbo-mozart-1-pro-new</url>
         <price>44900</price>
         <currencyId>RUR</currencyId>
@@ -1258,10 +1180,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-080-LINGBO-T8-MAX" available="false">
+      <offer id="460817874437" available="false">
         <name>Проектор Lingbo T8 Max</name>
         <vendor>Lingbo</vendor>
-        <model>T8 Max</model>
         <url>https://caivvei.ru/proektor-lingbo-t8-max</url>
         <price>4700</price>
         <currencyId>RUR</currencyId>
@@ -1276,10 +1197,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-081-ACER-X139" available="false">
+      <offer id="540667237167" available="false">
         <name>Проектор Acer X139</name>
         <vendor>Acer</vendor>
-        <model>X139</model>
         <url>https://caivvei.ru/proektor-acer-x139</url>
         <price>38400</price>
         <currencyId>RUR</currencyId>
@@ -1293,10 +1213,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Формат">16:10</param>
       </offer>
-      <offer id="PRJ-082-MAGCUBIC-L018" available="false">
+      <offer id="765774988367" available="false">
         <name>Проектор Magcubic L018</name>
         <vendor>Magcubic</vendor>
-        <model>L018</model>
         <url>https://caivvei.ru/proektor-magcubic-l018</url>
         <price>8000</price>
         <currencyId>RUR</currencyId>
@@ -1307,10 +1226,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-083-THUNDEAL-TD85-PRO" available="false">
+      <offer id="364364003437" available="false">
         <name>Проектор ThundeaL TD85 Pro</name>
         <vendor>ThundeaL</vendor>
-        <model>TD85 Pro</model>
         <url>https://caivvei.ru/proektor-thundeal-td85-pro</url>
         <price>9700</price>
         <currencyId>RUR</currencyId>
@@ -1322,10 +1240,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-084-XGIMI-HORIZON-PRO" available="false">
+      <offer id="650198991697" available="false">
         <name>Проектор XGIMI HORIZON Pro</name>
         <vendor>XGIMI</vendor>
-        <model>HORIZON Pro</model>
         <url>https://caivvei.ru/proektor-xgimi-horizon-pro</url>
         <price>118000</price>
         <currencyId>RUR</currencyId>
@@ -1336,10 +1253,9 @@
         <param name="Система">Android TV</param>
         <param name="Разъёмы">HDMI, USB, LAN</param>
       </offer>
-      <offer id="PRJ-085-BYINTEK-U14-PRO" available="false">
+      <offer id="333529469837" available="false">
         <name>Проектор BYINTEK U14 Pro</name>
         <vendor>BYINTEK</vendor>
-        <model>U14 Pro</model>
         <url>https://caivvei.ru/proektor-byintek-u14-pro</url>
         <price>17400</price>
         <currencyId>RUR</currencyId>
@@ -1352,10 +1268,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-086-CACTUS-CS-PRE-08B" available="false">
+      <offer id="547830283397" available="false">
         <name>Проектор Cactus CS-PRE.08B</name>
         <vendor>Cactus</vendor>
-        <model>CS-PRE.08B</model>
         <url>https://caivvei.ru/proektor-cactus-cs-pre-08b</url>
         <price>4300</price>
         <currencyId>RUR</currencyId>
@@ -1368,10 +1283,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-087-EPSON-CO-W01" available="false">
+      <offer id="756265438097" available="false">
         <name>Проектор Epson CO-W01</name>
         <vendor>Epson</vendor>
-        <model>CO-W01</model>
         <url>https://caivvei.ru/proektor-epson-co-w01</url>
         <price>34800</price>
         <currencyId>RUR</currencyId>
@@ -1383,10 +1297,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:10</param>
       </offer>
-      <offer id="PRJ-088-VIEWSONIC-PA503W" available="false">
+      <offer id="169957748977" available="false">
         <name>Проектор ViewSonic PA503W</name>
         <vendor>ViewSonic</vendor>
-        <model>PA503W</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-pa503w</url>
         <price>28900</price>
         <currencyId>RUR</currencyId>
@@ -1400,10 +1313,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">16:10</param>
       </offer>
-      <offer id="PRJ-089-EXELL-EXD101" available="false">
+      <offer id="348990217827" available="false">
         <name>Проектор Exell EXD101</name>
         <vendor>Exell</vendor>
-        <model>EXD101</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-exell-exd101</url>
         <price>35000</price>
         <currencyId>RUR</currencyId>
@@ -1416,10 +1328,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-090-LINGBO-PLAY-03" available="false">
+      <offer id="849305107397" available="false">
         <name>Проектор Lingbo Play 03</name>
         <vendor>Lingbo</vendor>
-        <model>Play 03</model>
         <url>https://caivvei.ru/proektor-lingbo-play-03</url>
         <price>3700</price>
         <currencyId>RUR</currencyId>
@@ -1433,10 +1344,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-091-FLIXTONE-E900-ULTRA" available="false">
+      <offer id="170200213247" available="false">
         <name>Проектор FlixTone E900 Ultra</name>
         <vendor>FlixTone</vendor>
-        <model>E900 Ultra</model>
         <url>https://caivvei.ru/proektor-flixtone-e900-ultra</url>
         <price>18200</price>
         <currencyId>RUR</currencyId>
@@ -1447,10 +1357,9 @@
         <param name="Технология">1LCD</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-092-EXELL-EXD201W" available="false">
+      <offer id="398472903147" available="false">
         <name>Проектор Exell EXD201W</name>
         <vendor>Exell</vendor>
-        <model>EXD201W</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-exell-exd201w</url>
         <price>31800</price>
         <currencyId>RUR</currencyId>
@@ -1465,10 +1374,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">16:10</param>
       </offer>
-      <offer id="PRJ-093-LENOVO-XIAOXIN-100P" available="false">
+      <offer id="828058117287" available="false">
         <name>Проектор Lenovo Xiaoxin 100P</name>
         <vendor>Lenovo</vendor>
-        <model>Xiaoxin 100P</model>
         <url>https://caivvei.ru/proektor-lenovo-xiaoxin-100p</url>
         <price>13000</price>
         <currencyId>RUR</currencyId>
@@ -1480,10 +1388,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-094-THUNDEAL-TD92-PRO" available="false">
+      <offer id="877351136397" available="false">
         <name>Проектор ThundeaL TD92 Pro</name>
         <vendor>ThundeaL</vendor>
-        <model>TD92 Pro</model>
         <url>https://caivvei.ru/proektor-thundeal-td92-pro</url>
         <price>13500</price>
         <currencyId>RUR</currencyId>
@@ -1497,10 +1404,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-095-THUNDEAL-TD80-PRO" available="false">
+      <offer id="901531800857" available="false">
         <name>Проектор ThundeaL TD80 Pro</name>
         <vendor>ThundeaL</vendor>
-        <model>TD80 Pro</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-thundeal-td80-pro</url>
         <price>5400</price>
         <currencyId>RUR</currencyId>
@@ -1514,10 +1420,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-096-LINGBO-M1-PRO" available="false">
+      <offer id="706886023587" available="false">
         <name>Проектор Lingbo M1 Pro</name>
         <vendor>Lingbo</vendor>
-        <model>M1 Pro</model>
         <url>https://caivvei.ru/proektor-lingbo-m1-pro</url>
         <price>4900</price>
         <currencyId>RUR</currencyId>
@@ -1531,10 +1436,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-097-LUCKYROAD-F28" available="false">
+      <offer id="935451145787" available="false">
         <name>Проектор Luckyroad F28</name>
         <vendor>Luckyroad</vendor>
-        <model>F28</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-luckyroad-f28</url>
         <price>5300</price>
         <currencyId>RUR</currencyId>
@@ -1544,10 +1448,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-098-CACTUS-CS-PRC-06B" available="false">
+      <offer id="568485838307" available="false">
         <name>Проектор Cactus CS-PRC.06B</name>
         <vendor>Cactus</vendor>
-        <model>CS-PRC.06B</model>
         <url>https://caivvei.ru/proektor-cactus-cs-prc-06b</url>
         <price>21500</price>
         <currencyId>RUR</currencyId>
@@ -1561,10 +1464,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-099-LENOVO-X3" available="false">
+      <offer id="585823408647" available="false">
         <name>Проектор Lenovo X3</name>
         <vendor>Lenovo</vendor>
-        <model>X3</model>
         <url>https://caivvei.ru/proektor-lenovo-x3</url>
         <price>21700</price>
         <currencyId>RUR</currencyId>
@@ -1578,10 +1480,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-100-EXELL-EXD101W" available="false">
+      <offer id="204001845057" available="false">
         <name>Проектор Exell EXD101W</name>
         <vendor>Exell</vendor>
-        <model>EXD101W</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-exell-exd101w</url>
         <price>29300</price>
         <currencyId>RUR</currencyId>
@@ -1593,10 +1494,9 @@
         <param name="Источник света">UHP</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-101-FRBBY-P30-PRO" available="false">
+      <offer id="453880405417" available="false">
         <name>Проектор FRBBY P30 Pro</name>
         <vendor>FRBBY</vendor>
-        <model>P30 Pro</model>
         <url>https://caivvei.ru/proektor-frbby-p30-pro</url>
         <price>5300</price>
         <currencyId>RUR</currencyId>
@@ -1610,10 +1510,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-102-JMGO-N1S-4K" available="false">
+      <offer id="290049629087" available="false">
         <name>Проектор JMGO N1S 4K</name>
         <vendor>JMGO</vendor>
-        <model>N1S 4K</model>
         <url>https://caivvei.ru/proektor-jmgo-n1s-4k</url>
         <price>40400</price>
         <currencyId>RUR</currencyId>
@@ -1625,10 +1524,9 @@
         <param name="Источник света">Лазер</param>
         <param name="Разъёмы">HDMI, USB</param>
       </offer>
-      <offer id="PRJ-103-CACTUS-CS-PRM-07B" available="false">
+      <offer id="212705066457" available="false">
         <name>Проектор Cactus CS-PRM.07B</name>
         <vendor>Cactus</vendor>
-        <model>CS-PRM.07B</model>
         <url>https://caivvei.ru/proektor-cactus-cs-prm-07b</url>
         <price>7400</price>
         <currencyId>RUR</currencyId>
@@ -1639,10 +1537,9 @@
         <param name="Технология">1LCD</param>
         <param name="Разъёмы">HDMI, USB</param>
       </offer>
-      <offer id="PRJ-104-WANBO-X2-MAX" available="false">
+      <offer id="496554977867" available="false">
         <name>Проектор Wanbo X2 Max</name>
         <vendor>Wanbo</vendor>
-        <model>X2 Max</model>
         <url>https://caivvei.ru/proektor-wanbo-x2-max</url>
         <price>14300</price>
         <currencyId>RUR</currencyId>
@@ -1658,10 +1555,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-105-VIDDA-C5-ULTRA" available="false">
+      <offer id="375366095447" available="false">
         <name>Проектор Vidda C5 Ultra</name>
         <vendor>Vidda</vendor>
-        <model>C5 Ultra</model>
         <url>https://caivvei.ru/proektor-vidda-c5-ultra</url>
         <price>96800</price>
         <currencyId>RUR</currencyId>
@@ -1673,10 +1569,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-106-WANBO-T4" available="false">
+      <offer id="963251927237" available="false">
         <name>Проектор Wanbo T4</name>
         <vendor>Wanbo</vendor>
-        <model>T4</model>
         <url>https://caivvei.ru/proektor-wanbo-t4</url>
         <price>13400</price>
         <currencyId>RUR</currencyId>
@@ -1689,10 +1584,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-107-JMGO-N1" available="false">
+      <offer id="901163635617" available="false">
         <name>Проектор JMGO N1</name>
         <vendor>JMGO</vendor>
-        <model>N1</model>
         <url>https://caivvei.ru/proektor-jmgo-n1</url>
         <price>24700</price>
         <currencyId>RUR</currencyId>
@@ -1704,10 +1598,9 @@
         <param name="Разъёмы">HDMI, USB, AUX</param>
         <param name="Фокусировка">Автоматическая</param>
       </offer>
-      <offer id="PRJ-108-WANBO-DAVINCI-1" available="false">
+      <offer id="792214507667" available="false">
         <name>Проектор Wanbo DaVinci 1</name>
         <vendor>Wanbo</vendor>
-        <model>DaVinci 1</model>
         <url>https://caivvei.ru/proektor-wanbo-davinci-1</url>
         <price>17000</price>
         <currencyId>RUR</currencyId>
@@ -1719,10 +1612,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-109-WANBO-X1" available="false">
+      <offer id="716120511417" available="false">
         <name>Проектор Wanbo X1</name>
         <vendor>Wanbo</vendor>
-        <model>X1</model>
         <url>https://caivvei.ru/proektor-wanbo-x1</url>
         <price>8900</price>
         <currencyId>RUR</currencyId>
@@ -1732,10 +1624,9 @@
         <param name="Технология">LCD</param>
         <param name="Беспроводная связь">Wi-Fi</param>
       </offer>
-      <offer id="PRJ-110-THUNDEAL-TD85W" available="false">
+      <offer id="168900601077" available="false">
         <name>Проектор ThundeaL TD85W</name>
         <vendor>ThundeaL</vendor>
-        <model>TD85W</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-thundeal-td85w</url>
         <price>15100</price>
         <currencyId>RUR</currencyId>
@@ -1747,10 +1638,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-111-YUYU-Q11" available="false">
+      <offer id="237588422707" available="false">
         <name>Проектор YUYU Q11</name>
         <vendor>YUYU</vendor>
-        <model>Q11</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-yuyu-q11</url>
         <price>27000</price>
         <currencyId>RUR</currencyId>
@@ -1760,10 +1650,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-112-REDMI-PROJECTOR-4-PRO" available="false">
+      <offer id="167607608757" available="false">
         <name>Проектор Redmi Projector 4 Pro</name>
         <vendor>Redmi</vendor>
-        <model>Projector 4 Pro</model>
         <url>https://caivvei.ru/proektor-redmi-projector-4-pro</url>
         <price>22800</price>
         <currencyId>RUR</currencyId>
@@ -1774,10 +1663,9 @@
         <param name="Технология">1LCD</param>
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
       </offer>
-      <offer id="PRJ-113-SAMSUNG-THE-FREESTYLE-SP-LSP3BLA" available="false">
+      <offer id="377423579097" available="false">
         <name>Проектор Samsung The Freestyle SP-LSP3BLA</name>
         <vendor>Samsung</vendor>
-        <model>The Freestyle SP-LSP3BLA</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-samsung-the-freestyle-sp-lsp3bla</url>
         <price>27700</price>
         <currencyId>RUR</currencyId>
@@ -1791,10 +1679,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-114-INFOCUS-IN0024ST" available="false">
+      <offer id="270178455867" available="false">
         <name>Проектор InFocus IN0024ST</name>
         <vendor>InFocus</vendor>
-        <model>IN0024ST</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in0024st</url>
         <price>40600</price>
         <currencyId>RUR</currencyId>
@@ -1806,10 +1693,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-115-CACTUS-CS-PRM-01WT" available="false">
+      <offer id="402231196807" available="false">
         <name>Проектор Cactus CS-PRM.01WT</name>
         <vendor>Cactus</vendor>
-        <model>CS-PRM.01WT</model>
         <url>https://caivvei.ru/proektor-cactus-cs-prm-01wt</url>
         <price>14300</price>
         <currencyId>RUR</currencyId>
@@ -1822,10 +1708,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-116-XGIMI-HORIZON" available="false">
+      <offer id="866071390917" available="false">
         <name>Проектор XGIMI HORIZON</name>
         <vendor>XGIMI</vendor>
-        <model>HORIZON</model>
         <url>https://caivvei.ru/proektor-xgimi-horizon</url>
         <price>125100</price>
         <currencyId>RUR</currencyId>
@@ -1836,10 +1721,9 @@
         <param name="Яркость">1500 ISO лм</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-117-ACER-H6546" available="false">
+      <offer id="239969546967" available="false">
         <name>Проектор Acer H6546</name>
         <vendor>Acer</vendor>
-        <model>H6546</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-acer-h6546</url>
         <price>48800</price>
         <currencyId>RUR</currencyId>
@@ -1851,10 +1735,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-118-CACTUS-CS-PRC-05B" available="false">
+      <offer id="756381141877" available="false">
         <name>Проектор Cactus CS-PRC.05B</name>
         <vendor>Cactus</vendor>
-        <model>CS-PRC.05B</model>
         <url>https://caivvei.ru/proektor-cactus-cs-prc-05b</url>
         <price>17000</price>
         <currencyId>RUR</currencyId>
@@ -1869,10 +1752,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-119-KONKA-H31" available="false">
+      <offer id="261319734337" available="false">
         <name>Проектор Konka H31</name>
         <vendor>Konka</vendor>
-        <model>H31</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-konka-h31</url>
         <price>10200</price>
         <currencyId>RUR</currencyId>
@@ -1887,10 +1769,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-120-WANBO-DALI-1" available="false">
+      <offer id="574858304047" available="false">
         <name>Проектор Wanbo Dali 1</name>
         <vendor>Wanbo</vendor>
-        <model>Dali 1</model>
         <url>https://caivvei.ru/proektor-wanbo-dali-1</url>
         <price>9600</price>
         <currencyId>RUR</currencyId>
@@ -1906,10 +1787,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-121-WANBO-X5" available="false">
+      <offer id="180323640547" available="false">
         <name>Проектор Wanbo X5</name>
         <vendor>Wanbo</vendor>
-        <model>X5</model>
         <url>https://caivvei.ru/proektor-wanbo-x5</url>
         <price>29900</price>
         <currencyId>RUR</currencyId>
@@ -1921,10 +1801,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-122-BYINTEK-P70" available="false">
+      <offer id="925963038257" available="false">
         <name>Проектор BYINTEK P70</name>
         <vendor>BYINTEK</vendor>
-        <model>P70</model>
         <url>https://caivvei.ru/proektor-byintek-p70</url>
         <price>14400</price>
         <currencyId>RUR</currencyId>
@@ -1938,10 +1817,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-123-INFOCUS-IN0006SL" available="false">
+      <offer id="679031884237" available="false">
         <name>Проектор InFocus IN0006SL</name>
         <vendor>InFocus</vendor>
-        <model>IN0006SL</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in0006sl</url>
         <price>36900</price>
         <currencyId>RUR</currencyId>
@@ -1954,10 +1832,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-124-MAGCUBIC-M800" available="false">
+      <offer id="235213869067" available="false">
         <name>Проектор Magcubic M800</name>
         <vendor>Magcubic</vendor>
-        <model>M800</model>
         <url>https://caivvei.ru/proektor-magcubic-m800</url>
         <price>10600</price>
         <currencyId>RUR</currencyId>
@@ -1970,10 +1847,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-125-TOUYINGER-L10" available="false">
+      <offer id="516210796547" available="false">
         <name>Проектор TouYinger L10</name>
         <vendor>TouYinger</vendor>
-        <model>L10</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-touyinger-l10</url>
         <price>8500</price>
         <currencyId>RUR</currencyId>
@@ -1985,10 +1861,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-126-VIEWSONIC-PX701-4K" available="false">
+      <offer id="239459980547" available="false">
         <name>Проектор ViewSonic PX701-4K</name>
         <vendor>ViewSonic</vendor>
-        <model>PX701-4K</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-px701-4k</url>
         <price>73200</price>
         <currencyId>RUR</currencyId>
@@ -2001,10 +1876,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-127-EVERYCOM-Q10W-MAX" available="false">
+      <offer id="419068207427" available="false">
         <name>Проектор Everycom Q10W Max</name>
         <vendor>Everycom</vendor>
-        <model>Q10W Max</model>
         <url>https://caivvei.ru/proektor-everycom-q10w-max</url>
         <price>14300</price>
         <currencyId>RUR</currencyId>
@@ -2016,10 +1890,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-128-FORMOVIE-X5" available="false">
+      <offer id="120177805247" available="false">
         <name>Проектор Formovie X5</name>
         <vendor>Formovie</vendor>
-        <model>X5</model>
         <url>https://caivvei.ru/proektor-formovie-x5</url>
         <price>87700</price>
         <currencyId>RUR</currencyId>
@@ -2033,10 +1906,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-129-INFOCUS-IN0024SL" available="false">
+      <offer id="255291045867" available="false">
         <name>Проектор InFocus IN0024SL</name>
         <vendor>InFocus</vendor>
-        <model>IN0024SL</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in0024sl</url>
         <price>34500</price>
         <currencyId>RUR</currencyId>
@@ -2050,10 +1922,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-130-UMIIO-Q5" available="false">
+      <offer id="202929189617" available="false">
         <name>Проектор Umiio Q5</name>
         <vendor>Umiio</vendor>
-        <model>Q5</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-umiio-q5</url>
         <price>5000</price>
         <currencyId>RUR</currencyId>
@@ -2066,10 +1937,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">Android TV</param>
       </offer>
-      <offer id="PRJ-131-LINGBO-PLAY-06" available="false">
+      <offer id="992224381647" available="false">
         <name>Проектор Lingbo Play 06</name>
         <vendor>Lingbo</vendor>
-        <model>Play 06</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-lingbo-play-06</url>
         <price>10800</price>
         <currencyId>RUR</currencyId>
@@ -2080,11 +1950,10 @@
         <param name="Источник света">Лазер</param>
         <param name="Беспроводная связь">Bluetooth</param>
       </offer>
-      <offer id="PRJ-132-WANBO-X5-PRO-NEW" available="false">
+      <offer id="775544508007" available="false">
         <name>Проектор Wanbo X5 Pro New</name>
         <vendor>Wanbo</vendor>
-        <model>X5 Pro New</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-wanbo-x5-pro-new</url>
+        <url>https://caivvei.ru/proektor-wanbo-x5-pro-new</url>
         <price>26100</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2096,11 +1965,10 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-133-JMGO-O3" available="false">
+      <offer id="205145092137" available="false">
         <name>Проектор JMGO O3</name>
         <vendor>JMGO</vendor>
-        <model>O3</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-o3</url>
+        <url>https://caivvei.ru/proektor-jmgo-o3</url>
         <price>32700</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2110,11 +1978,10 @@
         <param name="Технология">DLP</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-134-LENOVO-XIAOXIN-100M" available="false">
+      <offer id="604935433447" available="false">
         <name>Проектор Lenovo Xiaoxin 100M</name>
         <vendor>Lenovo</vendor>
-        <model>Xiaoxin 100M</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-lenovo-xiaoxin-100m</url>
+        <url>https://caivvei.ru/proektor-lenovo-xiaoxin-100m</url>
         <price>12800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2125,10 +1992,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-135-ACER-X1328WI" available="false">
+      <offer id="737911339017" available="false">
         <name>Проектор Acer X1328WI</name>
         <vendor>Acer</vendor>
-        <model>X1328WI</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-acer-x1328wi</url>
         <price>41900</price>
         <currencyId>RUR</currencyId>
@@ -2142,11 +2008,10 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Формат">16:10</param>
       </offer>
-      <offer id="PRJ-136-JMGO-N1-ULTRA" available="false">
+      <offer id="330604952307" available="false">
         <name>Проектор JMGO N1 Ultra</name>
         <vendor>JMGO</vendor>
-        <model>N1 Ultra</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n1-ultra</url>
+        <url>https://caivvei.ru/proektor-jmgo-n1-ultra</url>
         <price>98100</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2156,11 +2021,10 @@
         <param name="Технология">DLP</param>
         <param name="Беспроводная связь">Wi-Fi</param>
       </offer>
-      <offer id="PRJ-137-TOUYINGER-Q13-GAME" available="false">
+      <offer id="957686393087" available="false">
         <name>Проектор TouYinger Q13 Game</name>
         <vendor>TouYinger</vendor>
-        <model>Q13 Game</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-touyinger-q13-game</url>
+        <url>https://caivvei.ru/proektor-touyinger-q13-game</url>
         <price>16900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2173,10 +2037,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-138-VIEWSONIC-LSD400HD-ST" available="false">
+      <offer id="963512279657" available="false">
         <name>Проектор ViewSonic LSD400HD-ST</name>
         <vendor>ViewSonic</vendor>
-        <model>LSD400HD-ST</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-lsd400hd-st</url>
         <price>68100</price>
         <currencyId>RUR</currencyId>
@@ -2188,11 +2051,10 @@
         <param name="Источник света">Лазер</param>
         <param name="Оптика">Короткофокусная</param>
       </offer>
-      <offer id="PRJ-139-XGIMI-Z6X-PRO" available="false">
+      <offer id="350073495827" available="false">
         <name>Проектор XGIMI Z6X Pro</name>
         <vendor>XGIMI</vendor>
-        <model>Z6X Pro</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-z6x-pro</url>
+        <url>https://caivvei.ru/proektor-xgimi-z6x-pro</url>
         <price>30000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2205,10 +2067,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Фокусировка">Автоматическая</param>
       </offer>
-      <offer id="PRJ-140-VIEWSONIC-PA503S" available="false">
+      <offer id="660305635677" available="false">
         <name>Проектор ViewSonic PA503S</name>
         <vendor>ViewSonic</vendor>
-        <model>PA503S</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-pa503s</url>
         <price>26100</price>
         <currencyId>RUR</currencyId>
@@ -2221,10 +2082,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-141-UMIIO-Q3-PRO" available="false">
+      <offer id="534714648697" available="false">
         <name>Проектор Umiio Q3 Pro</name>
         <vendor>Umiio</vendor>
-        <model>Q3 Pro</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-umiio-q3-pro</url>
         <price>7000</price>
         <currencyId>RUR</currencyId>
@@ -2238,10 +2098,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-142-BYINTEK-U90" available="false">
+      <offer id="510591165567" available="false">
         <name>Проектор BYINTEK U90</name>
         <vendor>BYINTEK</vendor>
-        <model>U90</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-u90</url>
         <price>22300</price>
         <currencyId>RUR</currencyId>
@@ -2254,10 +2113,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-143-INFOCUS-IN0022SL" available="false">
+      <offer id="273057659287" available="false">
         <name>Проектор InFocus IN0022SL</name>
         <vendor>InFocus</vendor>
-        <model>IN0022SL</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in0022sl</url>
         <price>31000</price>
         <currencyId>RUR</currencyId>
@@ -2271,10 +2129,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-144-VIEWSONIC-PA700W" available="false">
+      <offer id="515790254317" available="false">
         <name>Проектор ViewSonic PA700W</name>
         <vendor>ViewSonic</vendor>
-        <model>PA700W</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-pa700w</url>
         <price>35200</price>
         <currencyId>RUR</currencyId>
@@ -2286,10 +2143,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:10</param>
       </offer>
-      <offer id="PRJ-145-LUCKYROAD-F20" available="false">
+      <offer id="895658383707" available="false">
         <name>Проектор Luckyroad F20</name>
         <vendor>Luckyroad</vendor>
-        <model>F20</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-luckyroad-f20</url>
         <price>6700</price>
         <currencyId>RUR</currencyId>
@@ -2299,10 +2155,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Фокусировка">Автоматическая</param>
       </offer>
-      <offer id="PRJ-146-LUCKYROAD-F58" available="false">
+      <offer id="892130255717" available="false">
         <name>Проектор Luckyroad F58</name>
         <vendor>Luckyroad</vendor>
-        <model>F58</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-luckyroad-f58</url>
         <price>30900</price>
         <currencyId>RUR</currencyId>
@@ -2316,10 +2171,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-147-BYINTEK-P20" available="false">
+      <offer id="810122938257" available="false">
         <name>Проектор BYINTEK P20</name>
         <vendor>BYINTEK</vendor>
-        <model>P20</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-p20</url>
         <price>15700</price>
         <currencyId>RUR</currencyId>
@@ -2332,11 +2186,10 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-148-DANGBEI-ATOM" available="false">
+      <offer id="776910251957" available="false">
         <name>Проектор Dangbei Atom</name>
         <vendor>Dangbei</vendor>
-        <model>Atom</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-atom</url>
+        <url>https://caivvei.ru/proektor-dangbei-atom</url>
         <price>52300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2350,11 +2203,10 @@
         <param name="Система">Google TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-149-ROMBICA-MULTIVERSE-U5-ST" available="false">
+      <offer id="560379231597" available="false">
         <name>Проектор Rombica Multiverse U5 ST</name>
         <vendor>Rombica</vendor>
-        <model>Multiverse U5 ST</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-rombica-multiverse-u5-st</url>
+        <url>https://caivvei.ru/proektor-rombica-multiverse-u5-st</url>
         <price>53900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2366,10 +2218,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-150-VIDDA-LIGHTGO" available="false">
+      <offer id="271675763397" available="false">
         <name>Проектор Vidda LightGo</name>
         <vendor>Vidda</vendor>
-        <model>LightGo</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-lightgo</url>
         <price>62900</price>
         <currencyId>RUR</currencyId>
@@ -2383,11 +2234,10 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-151-XIAOMI-MI-SMART-PROJECTOR-2" available="false">
+      <offer id="315923585097" available="false">
         <name>Проектор Xiaomi Mi Smart Projector 2</name>
         <vendor>Xiaomi</vendor>
-        <model>Mi Smart Projector 2</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-mi-smart-projector-2</url>
+        <url>https://caivvei.ru/proektor-xiaomi-mi-smart-projector-2</url>
         <price>49400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2397,11 +2247,10 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-152-TOUYINGER-H8-MAX" available="false">
+      <offer id="543570741007" available="false">
         <name>Проектор TouYinger H8 Max</name>
         <vendor>TouYinger</vendor>
-        <model>H8 Max</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-touyinger-h8-max</url>
+        <url>https://caivvei.ru/proektor-touyinger-h8-max</url>
         <price>16000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2413,10 +2262,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-153-ACER-X1229HP" available="false">
+      <offer id="535184533677" available="false">
         <name>Проектор Acer X1229HP</name>
         <vendor>Acer</vendor>
-        <model>X1229HP</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-acer-x1229hp</url>
         <price>27700</price>
         <currencyId>RUR</currencyId>
@@ -2427,11 +2275,10 @@
         <param name="Технология">DLP</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-154-FLIXTONE-D11-MASTER" available="false">
+      <offer id="386772014107" available="false">
         <name>Проектор FlixTone D11 Master</name>
         <vendor>FlixTone</vendor>
-        <model>D11 Master</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-flixtone-d11-master</url>
+        <url>https://caivvei.ru/proektor-flixtone-d11-master</url>
         <price>26100</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2444,11 +2291,10 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-155-REDMI-PROJECTOR-3-PRO" available="false">
+      <offer id="905021840617" available="false">
         <name>Проектор Redmi Projector 3 Pro</name>
         <vendor>Redmi</vendor>
-        <model>Projector 3 Pro</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-redmi-projector-3-pro</url>
+        <url>https://caivvei.ru/proektor-redmi-projector-3-pro</url>
         <price>17500</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2460,11 +2306,10 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-156-EPSON-EB-E01" available="false">
+      <offer id="798915905707" available="false">
         <name>Проектор Epson EB-E01</name>
         <vendor>Epson</vendor>
-        <model>EB-E01</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-eb-e01</url>
+        <url>https://caivvei.ru/proektor-epson-eb-e01</url>
         <price>48400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2476,10 +2321,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Технология">3LCD</param>
       </offer>
-      <offer id="PRJ-157-LUCKYROAD-X10" available="false">
+      <offer id="692382858067" available="false">
         <name>Проектор Luckyroad X10</name>
         <vendor>Luckyroad</vendor>
-        <model>X10</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-luckyroad-x10</url>
         <price>5500</price>
         <currencyId>RUR</currencyId>
@@ -2490,10 +2334,9 @@
         <param name="Разъёмы">HDMI, USB, RJ-45</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-158-ACER-X1228H" available="false">
+      <offer id="829906643517" available="false">
         <name>Проектор Acer X1228H</name>
         <vendor>Acer</vendor>
-        <model>X1228H</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-acer-x1228h</url>
         <price>35900</price>
         <currencyId>RUR</currencyId>
@@ -2507,11 +2350,10 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-159-BENQ-W1070" available="false">
+      <offer id="805590946877" available="false">
         <name>Проектор BenQ W1070</name>
         <vendor>BenQ</vendor>
-        <model>W1070</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-benq-w1070</url>
+        <url>https://caivvei.ru/proektor-benq-w1070</url>
         <price>49300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2521,10 +2363,9 @@
         <param name="Технология">DLP</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-160-ROMBICA-MULTIVERSE-A1" available="false">
+      <offer id="766342888417" available="false">
         <name>Проектор Rombica Multiverse A1</name>
         <vendor>Rombica</vendor>
-        <model>Multiverse A1</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-rombica-multiverse-a1</url>
         <price>11300</price>
         <currencyId>RUR</currencyId>
@@ -2535,11 +2376,10 @@
         <param name="Технология">LCD</param>
         <param name="Беспроводная связь">Wi-Fi</param>
       </offer>
-      <offer id="PRJ-161-XGIMI-MOGO-4-LASER" available="false">
+      <offer id="725749701637" available="false">
         <name>Проектор XGIMI MoGo 4 Laser</name>
         <vendor>XGIMI</vendor>
-        <model>MoGo 4 Laser</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-mogo-4-laser</url>
+        <url>https://caivvei.ru/proektor-xgimi-mogo-4-laser</url>
         <price>60900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2550,10 +2390,9 @@
         <param name="Система">Google TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-162-ACER-H6546KI" available="false">
+      <offer id="365882262757" available="false">
         <name>Проектор Acer H6546KI</name>
         <vendor>Acer</vendor>
-        <model>H6546KI</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-acer-h6546ki</url>
         <price>55800</price>
         <currencyId>RUR</currencyId>
@@ -2565,10 +2404,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-163-ACER-X1123HP" available="false">
+      <offer id="227726873887" available="false">
         <name>Проектор Acer X1123HP</name>
         <vendor>Acer</vendor>
-        <model>X1123HP</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-acer-x1123hp</url>
         <price>24200</price>
         <currencyId>RUR</currencyId>
@@ -2579,10 +2417,9 @@
         <param name="Технология">DLP</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-164-ACER-X1328WHN" available="false">
+      <offer id="713112262837" available="false">
         <name>Проектор Acer X1328WHN</name>
         <vendor>Acer</vendor>
-        <model>X1328WHN</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-acer-x1328whn</url>
         <price>40800</price>
         <currencyId>RUR</currencyId>
@@ -2595,10 +2432,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Формат">16:10</param>
       </offer>
-      <offer id="PRJ-165-UMIIO-U30" available="false">
+      <offer id="818255598117" available="false">
         <name>Проектор Umiio U30</name>
         <vendor>Umiio</vendor>
-        <model>U30</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-umiio-u30</url>
         <price>5800</price>
         <currencyId>RUR</currencyId>
@@ -2609,10 +2445,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-166-WZATCO-C3" available="false">
+      <offer id="592707387257" available="false">
         <name>Проектор WZATCO C3</name>
         <vendor>WZATCO</vendor>
-        <model>C3</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-wzatco-c3</url>
         <price>13400</price>
         <currencyId>RUR</currencyId>
@@ -2623,10 +2458,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-167-HISENSE-XR10" available="false">
+      <offer id="519256403197" available="false">
         <name>Проектор Hisense XR10</name>
         <vendor>Hisense</vendor>
-        <model>XR10</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-hisense-xr10</url>
         <price>449100</price>
         <currencyId>RUR</currencyId>
@@ -2638,10 +2472,9 @@
         <param name="Беспроводная связь">Bluetooth</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-168-VIEWSONIC-LX60HD" available="false">
+      <offer id="559747826027" available="false">
         <name>Проектор ViewSonic LX60HD</name>
         <vendor>ViewSonic</vendor>
-        <model>LX60HD</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-lx60hd</url>
         <price>18800</price>
         <currencyId>RUR</currencyId>
@@ -2653,11 +2486,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-169-WANBO-T2-ULTRA" available="false">
+      <offer id="116764258097" available="false">
         <name>Проектор Wanbo T2 Ultra</name>
         <vendor>Wanbo</vendor>
-        <model>T2 Ultra</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-wanbo-t2-ultra</url>
+        <url>https://caivvei.ru/proektor-wanbo-t2-ultra</url>
         <price>19000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2670,10 +2502,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-170-EVERYCOM-YG810" available="false">
+      <offer id="953704998217" available="false">
         <name>Проектор Everycom YG810</name>
         <vendor>Everycom</vendor>
-        <model>YG810</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-everycom-yg810</url>
         <price>15900</price>
         <currencyId>RUR</currencyId>
@@ -2684,10 +2515,9 @@
         <param name="Технология">1LCD</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-171-EXELL-EXL203Z" available="false">
+      <offer id="917598443447" available="false">
         <name>Проектор Exell EXL203Z</name>
         <vendor>Exell</vendor>
-        <model>EXL203Z</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-exell-exl203z</url>
         <price>53000</price>
         <currencyId>RUR</currencyId>
@@ -2700,11 +2530,10 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-172-QUORO-A6" available="false">
+      <offer id="220730122807" available="false">
         <name>Проектор QUORO A6</name>
         <vendor>QUORO</vendor>
-        <model>A6</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-quoro-a6</url>
+        <url>https://caivvei.ru/proektor-quoro-a6</url>
         <price>49300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2715,10 +2544,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-173-THUNDEAL-TD85-MINI" available="false">
+      <offer id="949925356307" available="false">
         <name>Проектор ThundeaL TD85 Mini</name>
         <vendor>ThundeaL</vendor>
-        <model>TD85 Mini</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-thundeal-td85-mini</url>
         <price>6300</price>
         <currencyId>RUR</currencyId>
@@ -2730,11 +2558,10 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-174-WANBO-MOZART-1S" available="false">
+      <offer id="469977648097" available="false">
         <name>Проектор Wanbo Mozart 1S</name>
         <vendor>Wanbo</vendor>
-        <model>Mozart 1S</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-wanbo-mozart-1s</url>
+        <url>https://caivvei.ru/proektor-wanbo-mozart-1s</url>
         <price>38400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2746,11 +2573,10 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">VIDAA</param>
       </offer>
-      <offer id="PRJ-175-BENQ-MW560" available="false">
+      <offer id="401375735157" available="false">
         <name>Проектор BenQ MW560</name>
         <vendor>BenQ</vendor>
-        <model>MW560</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-benq-mw560</url>
+        <url>https://caivvei.ru/proektor-benq-mw560</url>
         <price>28600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2762,10 +2588,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-176-BYINTEK-P70X" available="false">
+      <offer id="847115425677" available="false">
         <name>Проектор BYINTEK P70X</name>
         <vendor>BYINTEK</vendor>
-        <model>P70X</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-p70x</url>
         <price>14200</price>
         <currencyId>RUR</currencyId>
@@ -2780,11 +2605,10 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-177-XGIMI-H2" available="false">
+      <offer id="941156215157" available="false">
         <name>Проектор XGIMI H2</name>
         <vendor>XGIMI</vendor>
-        <model>H2</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-h2</url>
+        <url>https://caivvei.ru/proektor-xgimi-h2</url>
         <price>62900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2795,11 +2619,10 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-178-XGIMI-MOGO-2-PRO" available="false">
+      <offer id="118236332637" available="false">
         <name>Проектор XGIMI MoGo 2 Pro</name>
         <vendor>XGIMI</vendor>
-        <model>MoGo 2 Pro</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-mogo-2-pro</url>
+        <url>https://caivvei.ru/proektor-xgimi-mogo-2-pro</url>
         <price>27400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2811,11 +2634,10 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-179-XGIMI-MOGO-4" available="false">
+      <offer id="849733176377" available="false">
         <name>Проектор XGIMI MoGo 4</name>
         <vendor>XGIMI</vendor>
-        <model>MoGo 4</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-mogo-4</url>
+        <url>https://caivvei.ru/proektor-xgimi-mogo-4</url>
         <price>38400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2826,10 +2648,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-181-UMIIO-Q4-PRO" available="false">
+      <offer id="479949860197" available="false">
         <name>Проектор Umiio Q4 Pro</name>
         <vendor>Umiio</vendor>
-        <model>Q4 Pro</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-umiio-q4-pro</url>
         <price>4900</price>
         <currencyId>RUR</currencyId>
@@ -2842,10 +2663,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-182-HISENSE-C1" available="false">
+      <offer id="488688928607" available="false">
         <name>Проектор Hisense C1</name>
         <vendor>Hisense</vendor>
-        <model>C1</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-hisense-c1</url>
         <price>98900</price>
         <currencyId>RUR</currencyId>
@@ -2858,11 +2678,10 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">VIDAA</param>
       </offer>
-      <offer id="PRJ-183-EPSON-EH-TW740" available="false">
+      <offer id="201252572807" available="false">
         <name>Проектор Epson EH-TW740</name>
         <vendor>Epson</vendor>
-        <model>EH-TW740</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-eh-tw740</url>
+        <url>https://caivvei.ru/proektor-epson-eh-tw740</url>
         <price>62400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2871,10 +2690,9 @@
         <param name="Разрешение">1920 × 1080</param>
         <param name="Технология">3LCD</param>
       </offer>
-      <offer id="PRJ-184-EXELL-EXD203STW" available="false">
+      <offer id="918045400257" available="false">
         <name>Проектор Exell EXD203STW</name>
         <vendor>Exell</vendor>
-        <model>EXD203STW</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-exell-exd203stw</url>
         <price>43300</price>
         <currencyId>RUR</currencyId>
@@ -2887,11 +2705,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-185-XGIMI-Z6X" available="false">
+      <offer id="595058204037" available="false">
         <name>Проектор XGIMI Z6X</name>
         <vendor>XGIMI</vendor>
-        <model>Z6X</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-z6x</url>
+        <url>https://caivvei.ru/proektor-xgimi-z6x</url>
         <price>20700</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2901,10 +2718,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Разъёмы">HDMI, USB</param>
       </offer>
-      <offer id="PRJ-186-BYINTEK-U4" available="false">
+      <offer id="254079893717" available="false">
         <name>Проектор BYINTEK U4</name>
         <vendor>BYINTEK</vendor>
-        <model>U4</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-u4</url>
         <price>7000</price>
         <currencyId>RUR</currencyId>
@@ -2919,10 +2735,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-187-YUYU-Q12" available="false">
+      <offer id="843821358177" available="false">
         <name>Проектор YUYU Q12</name>
         <vendor>YUYU</vendor>
-        <model>Q12</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-yuyu-q12</url>
         <price>23100</price>
         <currencyId>RUR</currencyId>
@@ -2936,11 +2751,10 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-188-EPSON-EB-FH52" available="false">
+      <offer id="899776821037" available="false">
         <name>Проектор Epson EB-FH52</name>
         <vendor>Epson</vendor>
-        <model>EB-FH52</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-eb-fh52</url>
+        <url>https://caivvei.ru/proektor-epson-eb-fh52</url>
         <price>79200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2954,11 +2768,10 @@
         <param name="Формат">16:9</param>
         <param name="Технология">3LCD</param>
       </offer>
-      <offer id="PRJ-189-FLIXTONE-D11S" available="false">
+      <offer id="481107364807" available="false">
         <name>Проектор FlixTone D11S</name>
         <vendor>FlixTone</vendor>
-        <model>D11S</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-flixtone-d11s</url>
+        <url>https://caivvei.ru/proektor-flixtone-d11s</url>
         <price>25800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -2969,10 +2782,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-190-LUCKYROAD-F60" available="false">
+      <offer id="520167707257" available="false">
         <name>Проектор Luckyroad F60</name>
         <vendor>Luckyroad</vendor>
-        <model>F60</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-luckyroad-f60</url>
         <price>5000</price>
         <currencyId>RUR</currencyId>
@@ -2983,10 +2795,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-191-LINGBO-T10-MAX" available="false">
+      <offer id="656329260317" available="false">
         <name>Проектор Lingbo T10 Max</name>
         <vendor>Lingbo</vendor>
-        <model>T10 Max</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-lingbo-t10-max</url>
         <price>6600</price>
         <currencyId>RUR</currencyId>
@@ -2999,10 +2810,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-192-LUCKYROAD-F55" available="false">
+      <offer id="135137233977" available="false">
         <name>Проектор Luckyroad F55</name>
         <vendor>Luckyroad</vendor>
-        <model>F55</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-luckyroad-f55</url>
         <price>7200</price>
         <currencyId>RUR</currencyId>
@@ -3015,11 +2825,10 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-193-ARMELONA-AR-DY003" available="false">
+      <offer id="955125840877" available="false">
         <name>Проектор Armelona AR-DY003</name>
         <vendor>Armelona</vendor>
-        <model>AR-DY003</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-armelona-ar-dy003</url>
+        <url>https://caivvei.ru/proektor-armelona-ar-dy003</url>
         <price>5100</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3029,10 +2838,9 @@
         <param name="Технология">LCD</param>
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
       </offer>
-      <offer id="PRJ-194-DEXP-V370" available="false">
+      <offer id="109090154887" available="false">
         <name>Проектор DEXP V370</name>
         <vendor>DEXP</vendor>
-        <model>V370</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-dexp-v370</url>
         <price>9500</price>
         <currencyId>RUR</currencyId>
@@ -3044,10 +2852,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Разъёмы">HDMI, USB</param>
       </offer>
-      <offer id="PRJ-195-ROMBICA-RAY-ECLIPSE" available="false">
+      <offer id="563349046227" available="false">
         <name>Проектор Rombica Ray Eclipse</name>
         <vendor>Rombica</vendor>
-        <model>Ray Eclipse</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-rombica-ray-eclipse</url>
         <price>8500</price>
         <currencyId>RUR</currencyId>
@@ -3058,10 +2865,9 @@
         <param name="Технология">LCD</param>
         <param name="Разъёмы">HDMI, VGA</param>
       </offer>
-      <offer id="PRJ-196-VIEWSONIC-PA503X" available="false">
+      <offer id="273928246717" available="false">
         <name>Проектор ViewSonic PA503X</name>
         <vendor>ViewSonic</vendor>
-        <model>PA503X</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-pa503x</url>
         <price>29300</price>
         <currencyId>RUR</currencyId>
@@ -3075,11 +2881,10 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-197-ARMELONA-AR-DY002" available="false">
+      <offer id="470121283547" available="false">
         <name>Проектор Armelona AR-DY002</name>
         <vendor>Armelona</vendor>
-        <model>AR-DY002</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-armelona-ar-dy002</url>
+        <url>https://caivvei.ru/proektor-armelona-ar-dy002</url>
         <price>7900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3090,11 +2895,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
       </offer>
-      <offer id="PRJ-198-BENQ-MH560" available="false">
+      <offer id="111526761897" available="false">
         <name>Проектор BenQ MH560</name>
         <vendor>BenQ</vendor>
-        <model>MH560</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-benq-mh560</url>
+        <url>https://caivvei.ru/proektor-benq-mh560</url>
         <price>34000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3106,11 +2910,10 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-199-EPSON-EB-FH54" available="false">
+      <offer id="979072182307" available="false">
         <name>Проектор Epson EB-FH54</name>
         <vendor>Epson</vendor>
-        <model>EB-FH54</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-eb-fh54</url>
+        <url>https://caivvei.ru/proektor-epson-eb-fh54</url>
         <price>69400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3121,10 +2924,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-200-INFOCUS-IN3038SL" available="false">
+      <offer id="284884975007" available="false">
         <name>Проектор InFocus IN3038SL</name>
         <vendor>InFocus</vendor>
-        <model>IN3038SL</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in3038sl</url>
         <price>73700</price>
         <currencyId>RUR</currencyId>
@@ -3134,10 +2936,9 @@
         <param name="Технология">DLP</param>
         <param name="Беспроводная связь">Wi-Fi</param>
       </offer>
-      <offer id="PRJ-201-MIU-A10" available="false">
+      <offer id="890932985477" available="false">
         <name>Проектор MIU A10</name>
         <vendor>MIU</vendor>
-        <model>A10</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-miu-a10</url>
         <price>4700</price>
         <currencyId>RUR</currencyId>
@@ -3149,10 +2950,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Разъёмы">HDMI, 2 × USB, аудиовыход 3,5 мм</param>
       </offer>
-      <offer id="PRJ-202-BYINTEK-MANGO-1" available="false">
+      <offer id="555174770977" available="false">
         <name>Проектор BYINTEK Mango 1</name>
         <vendor>BYINTEK</vendor>
-        <model>Mango 1</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-mango-1</url>
         <price>4600</price>
         <currencyId>RUR</currencyId>
@@ -3167,10 +2967,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-203-ROMBICA-MULTIVERSE-M1" available="false">
+      <offer id="898911263527" available="false">
         <name>Проектор Rombica Multiverse M1</name>
         <vendor>Rombica</vendor>
-        <model>Multiverse M1</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-rombica-multiverse-m1</url>
         <price>11900</price>
         <currencyId>RUR</currencyId>
@@ -3181,11 +2980,10 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-204-XGIMI-PLAY-6" available="false">
+      <offer id="382422669427" available="false">
         <name>Проектор XGIMI Play 6</name>
         <vendor>XGIMI</vendor>
-        <model>Play 6</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-play-6</url>
+        <url>https://caivvei.ru/proektor-xgimi-play-6</url>
         <price>29600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3198,11 +2996,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-205-XGIMI-Z4-AURORA" available="false">
+      <offer id="127590917757" available="false">
         <name>Проектор XGIMI Z4 Aurora</name>
         <vendor>XGIMI</vendor>
-        <model>Z4 Aurora</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-z4-aurora</url>
+        <url>https://caivvei.ru/proektor-xgimi-z4-aurora</url>
         <price>34800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3211,11 +3008,10 @@
         <param name="Источник света">LED</param>
         <param name="Разъёмы">2 × HDMI, 2 × USB</param>
       </offer>
-      <offer id="PRJ-206-BENQ-MP625P" available="false">
+      <offer id="152045142247" available="false">
         <name>Проектор BenQ MP625P</name>
         <vendor>BenQ</vendor>
-        <model>MP625P</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-benq-mp625p</url>
+        <url>https://caivvei.ru/proektor-benq-mp625p</url>
         <price>18300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3225,11 +3021,10 @@
         <param name="Технология">DLP</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-207-LENOVO-YOGA-7000" available="false">
+      <offer id="442784704817" available="false">
         <name>Проектор Lenovo Yoga 7000</name>
         <vendor>Lenovo</vendor>
-        <model>Yoga 7000</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-lenovo-yoga-7000</url>
+        <url>https://caivvei.ru/proektor-lenovo-yoga-7000</url>
         <price>53900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3240,10 +3035,9 @@
         <param name="Источник света">LED</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-208-MAGCUBIC-HY300-PRO" available="false">
+      <offer id="974693752077" available="false">
         <name>Проектор Magcubic HY300 Pro</name>
         <vendor>Magcubic</vendor>
-        <model>HY300 Pro</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-magcubic-hy300-pro</url>
         <price>2100</price>
         <currencyId>RUR</currencyId>
@@ -3255,11 +3049,10 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-209-DANGBEI-MP1-MAX" available="false">
+      <offer id="845021376857" available="false">
         <name>Проектор Dangbei MP1 Max</name>
         <vendor>Dangbei</vendor>
-        <model>MP1 Max</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-mp1-max</url>
+        <url>https://caivvei.ru/proektor-dangbei-mp1-max</url>
         <price>113300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3271,11 +3064,10 @@
         <param name="Система">Google TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-210-XGIMI-HORIZON-20" available="false">
+      <offer id="707909722937" available="false">
         <name>Проектор XGIMI HORIZON 20</name>
         <vendor>XGIMI</vendor>
-        <model>HORIZON 20</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-horizon-20</url>
+        <url>https://caivvei.ru/proektor-xgimi-horizon-20</url>
         <price>134300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3285,11 +3077,10 @@
         <param name="Технология">DLP</param>
         <param name="Система">Google TV</param>
       </offer>
-      <offer id="PRJ-211-BENQ-TK710STI" available="false">
+      <offer id="670699112507" available="false">
         <name>Проектор BenQ TK710STI</name>
         <vendor>BenQ</vendor>
-        <model>TK710STI</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-benq-tk710sti</url>
+        <url>https://caivvei.ru/proektor-benq-tk710sti</url>
         <price>147300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3303,10 +3094,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-212-INFOCUS-IN1034" available="false">
+      <offer id="715773982977" available="false">
         <name>Проектор InFocus IN1034</name>
         <vendor>InFocus</vendor>
-        <model>IN1034</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in1034</url>
         <price>53300</price>
         <currencyId>RUR</currencyId>
@@ -3320,10 +3110,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-213-VIDDA-C3S" available="false">
+      <offer id="729462023447" available="false">
         <name>Проектор Vidda C3S</name>
         <vendor>Vidda</vendor>
-        <model>C3S</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c3s</url>
         <price>66200</price>
         <currencyId>RUR</currencyId>
@@ -3338,11 +3127,10 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-214-XGIMI-ELFIN" available="false">
+      <offer id="974227115347" available="false">
         <name>Проектор XGIMI Elfin</name>
         <vendor>XGIMI</vendor>
-        <model>Elfin</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-elfin</url>
+        <url>https://caivvei.ru/proektor-xgimi-elfin</url>
         <price>57500</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3353,10 +3141,9 @@
         <param name="Система">Android TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-215-ACER-X129H" available="false">
+      <offer id="848393696597" available="false">
         <name>Проектор Acer X129H</name>
         <vendor>Acer</vendor>
-        <model>X129H</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-acer-x129h</url>
         <price>35600</price>
         <currencyId>RUR</currencyId>
@@ -3366,11 +3153,10 @@
         <param name="Разрешение">1024 × 768</param>
         <param name="Технология">DLP</param>
       </offer>
-      <offer id="PRJ-216-LENOVO-XIAOXIN-100" available="false">
+      <offer id="428246910387" available="false">
         <name>Проектор Lenovo Xiaoxin 100</name>
         <vendor>Lenovo</vendor>
-        <model>Xiaoxin 100</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-lenovo-xiaoxin-100</url>
+        <url>https://caivvei.ru/proektor-lenovo-xiaoxin-100</url>
         <price>13400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3380,11 +3166,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-217-XGIMI-ELFIN-FLIP" available="false">
+      <offer id="765529155717" available="false">
         <name>Проектор XGIMI Elfin Flip</name>
         <vendor>XGIMI</vendor>
-        <model>Elfin Flip</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-elfin-flip</url>
+        <url>https://caivvei.ru/proektor-xgimi-elfin-flip</url>
         <price>47600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3394,11 +3179,10 @@
         <param name="Технология">DLP</param>
         <param name="Беспроводная связь">Wi-Fi</param>
       </offer>
-      <offer id="PRJ-218-XGIMI-HORIZON-20-MAX" available="false">
+      <offer id="778410060567" available="false">
         <name>Проектор XGIMI HORIZON 20 Max</name>
         <vendor>XGIMI</vendor>
-        <model>HORIZON 20 Max</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-horizon-20-max</url>
+        <url>https://caivvei.ru/proektor-xgimi-horizon-20-max</url>
         <price>198200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3407,10 +3191,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">Google TV</param>
       </offer>
-      <offer id="PRJ-219-EVERYCOM-R16-MINI" available="false">
+      <offer id="556239539477" available="false">
         <name>Проектор Everycom R16 Mini</name>
         <vendor>Everycom</vendor>
-        <model>R16 Mini</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-everycom-r16-mini</url>
         <price>4100</price>
         <currencyId>RUR</currencyId>
@@ -3422,10 +3205,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-220-EXELL-EXD102STW" available="false">
+      <offer id="659355774057" available="false">
         <name>Проектор Exell EXD102STW</name>
         <vendor>Exell</vendor>
-        <model>EXD102STW</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-exell-exd102stw</url>
         <price>36200</price>
         <currencyId>RUR</currencyId>
@@ -3438,10 +3220,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-221-HISENSE-C2" available="false">
+      <offer id="511508348817" available="false">
         <name>Проектор Hisense C2</name>
         <vendor>Hisense</vendor>
-        <model>C2</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-hisense-c2</url>
         <price>112400</price>
         <currencyId>RUR</currencyId>
@@ -3454,11 +3235,10 @@
         <param name="Беспроводная связь">Bluetooth</param>
         <param name="Система">VIDAA</param>
       </offer>
-      <offer id="PRJ-222-TOUYINGER-L9W-ULTRA" available="false">
+      <offer id="182547632737" available="false">
         <name>Проектор TouYinger L9W Ultra</name>
         <vendor>TouYinger</vendor>
-        <model>L9W Ultra</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-touyinger-l9w-ultra</url>
+        <url>https://caivvei.ru/proektor-touyinger-l9w-ultra</url>
         <price>6600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3470,10 +3250,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-223-EVERYCOM-HQ10W" available="false">
+      <offer id="193234870007" available="false">
         <name>Проектор Everycom HQ10W</name>
         <vendor>Everycom</vendor>
-        <model>HQ10W</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-everycom-hq10w</url>
         <price>19000</price>
         <currencyId>RUR</currencyId>
@@ -3486,10 +3265,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-224-INFOCUS-IN0002SL" available="false">
+      <offer id="126487157457" available="false">
         <name>Проектор InFocus IN0002SL</name>
         <vendor>InFocus</vendor>
-        <model>IN0002SL</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in0002sl</url>
         <price>30200</price>
         <currencyId>RUR</currencyId>
@@ -3503,10 +3281,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-225-INFOCUS-IN1006SL" available="false">
+      <offer id="108727155777" available="false">
         <name>Проектор InFocus IN1006SL</name>
         <vendor>InFocus</vendor>
-        <model>IN1006SL</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in1006sl</url>
         <price>60700</price>
         <currencyId>RUR</currencyId>
@@ -3516,10 +3293,9 @@
         <param name="Технология">DLP</param>
         <param name="Разъёмы">HDMI, USB</param>
       </offer>
-      <offer id="PRJ-226-VIDDA-C5-MASTER" available="false">
+      <offer id="272857203467" available="false">
         <name>Проектор Vidda C5 Master</name>
         <vendor>Vidda</vendor>
-        <model>C5 Master</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-vidda-c5-master</url>
         <price>149700</price>
         <currencyId>RUR</currencyId>
@@ -3532,10 +3308,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-227-BYINTEK-U75" available="false">
+      <offer id="101187395307" available="false">
         <name>Проектор BYINTEK U75</name>
         <vendor>BYINTEK</vendor>
-        <model>U75</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-u75</url>
         <price>18800</price>
         <currencyId>RUR</currencyId>
@@ -3547,10 +3322,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-228-EXELL-EXD307Z" available="false">
+      <offer id="362709631797" available="false">
         <name>Проектор Exell EXD307Z</name>
         <vendor>Exell</vendor>
-        <model>EXD307Z</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-exell-exd307z</url>
         <price>83000</price>
         <currencyId>RUR</currencyId>
@@ -3563,11 +3337,10 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-229-TOUYINGER-Q14W" available="false">
+      <offer id="931442238597" available="false">
         <name>Проектор TouYinger Q14W</name>
         <vendor>TouYinger</vendor>
-        <model>Q14W</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-touyinger-q14w</url>
+        <url>https://caivvei.ru/proektor-touyinger-q14w</url>
         <price>40000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3580,11 +3353,10 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-230-BENQ-MX560C" available="false">
+      <offer id="522237803597" available="false">
         <name>Проектор BenQ MX560C</name>
         <vendor>BenQ</vendor>
-        <model>MX560C</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-benq-mx560c</url>
+        <url>https://caivvei.ru/proektor-benq-mx560c</url>
         <price>31400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3594,11 +3366,10 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-231-WANBO-X2-PRO" available="false">
+      <offer id="107488142847" available="false">
         <name>Проектор Wanbo X2 Pro</name>
         <vendor>Wanbo</vendor>
-        <model>X2 Pro</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-wanbo-x2-pro</url>
+        <url>https://caivvei.ru/proektor-wanbo-x2-pro</url>
         <price>14300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3612,11 +3383,10 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-232-XGIMI-Z9X-HIGH-BRIGHTNESS" available="false">
+      <offer id="895724119047" available="false">
         <name>Проектор XGIMI Z9X High Brightness</name>
         <vendor>XGIMI</vendor>
-        <model>Z9X High Brightness</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-z9x-high-brightness</url>
+        <url>https://caivvei.ru/proektor-xgimi-z9x-high-brightness</url>
         <price>71200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3626,10 +3396,9 @@
         <param name="Технология">DLP</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-233-EXELL-EXL407Z" available="false">
+      <offer id="435476914127" available="false">
         <name>Проектор Exell EXL407Z</name>
         <vendor>Exell</vendor>
-        <model>EXL407Z</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-exell-exl407z</url>
         <price>261700</price>
         <currencyId>RUR</currencyId>
@@ -3641,10 +3410,9 @@
         <param name="Источник света">Лазер</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-234-INFOCUS-IN1049" available="false">
+      <offer id="662511425817" available="false">
         <name>Проектор InFocus IN1049</name>
         <vendor>InFocus</vendor>
-        <model>IN1049</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in1049</url>
         <price>101900</price>
         <currencyId>RUR</currencyId>
@@ -3658,11 +3426,10 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">16:10</param>
       </offer>
-      <offer id="PRJ-235-JMGO-N5S-PRO" available="false">
+      <offer id="712702203387" available="false">
         <name>Проектор JMGO N5S Pro</name>
         <vendor>JMGO</vendor>
-        <model>N5S Pro</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-n5s-pro</url>
+        <url>https://caivvei.ru/proektor-jmgo-n5s-pro</url>
         <price>74500</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3674,11 +3441,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-237-XGIMI-AURA-3-MAX" available="false">
+      <offer id="811074745047" available="false">
         <name>Проектор XGIMI AURA 3 Max</name>
         <vendor>XGIMI</vendor>
-        <model>AURA 3 Max</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-aura-3-max</url>
+        <url>https://caivvei.ru/proektor-xgimi-aura-3-max</url>
         <price>251900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3690,10 +3456,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Система">Google TV</param>
       </offer>
-      <offer id="PRJ-238-XIAOMI-MI-SMART-PROJECTOR-2-PRO" available="false">
+      <offer id="571977276167" available="false">
         <name>Проектор Xiaomi Mi Smart Projector 2 Pro</name>
         <vendor>Xiaomi</vendor>
-        <model>Mi Smart Projector 2 Pro</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-mi-smart-projector-2-pro</url>
         <price>11000</price>
         <currencyId>RUR</currencyId>
@@ -3704,11 +3469,10 @@
         <param name="Источник света">LED</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-239-YOSHOOT-Y30" available="false">
+      <offer id="250709847397" available="false">
         <name>Проектор Yoshoot Y30</name>
         <vendor>Yoshoot</vendor>
-        <model>Y30</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-yoshoot-y30</url>
+        <url>https://caivvei.ru/proektor-yoshoot-y30</url>
         <price>14400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3718,11 +3482,10 @@
         <param name="Технология">1LCD</param>
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
       </offer>
-      <offer id="PRJ-240-FORMOVIE-THEATER-PREMIUM" available="false">
+      <offer id="252868252517" available="false">
         <name>Проектор Formovie Theater Premium</name>
         <vendor>Formovie</vendor>
-        <model>Theater Premium</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-formovie-theater-premium</url>
+        <url>https://caivvei.ru/proektor-formovie-theater-premium</url>
         <price>188400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3735,10 +3498,9 @@
         <param name="Система">Google TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-241-UMIIO-U10-PRO" available="false">
+      <offer id="693637220717" available="false">
         <name>Проектор Umiio U10 Pro</name>
         <vendor>Umiio</vendor>
-        <model>U10 Pro</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-umiio-u10-pro</url>
         <price>12300</price>
         <currencyId>RUR</currencyId>
@@ -3748,10 +3510,9 @@
         <param name="Разрешение">1920 × 1080</param>
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
       </offer>
-      <offer id="PRJ-242-YABER-K2S" available="false">
+      <offer id="427255985807" available="false">
         <name>Проектор Yaber K2s</name>
         <vendor>Yaber</vendor>
-        <model>K2s</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-yaber-k2s</url>
         <price>43100</price>
         <currencyId>RUR</currencyId>
@@ -3766,10 +3527,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-243-INFOCUS-IN0026SL" available="false">
+      <offer id="725211191747" available="false">
         <name>Проектор InFocus IN0026SL</name>
         <vendor>InFocus</vendor>
-        <model>IN0026SL</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in0026sl</url>
         <price>38100</price>
         <currencyId>RUR</currencyId>
@@ -3781,11 +3541,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:10</param>
       </offer>
-      <offer id="PRJ-244-LENOVO-T100" available="false">
+      <offer id="400175389357" available="false">
         <name>Проектор Lenovo T100</name>
         <vendor>Lenovo</vendor>
-        <model>T100</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-lenovo-t100</url>
+        <url>https://caivvei.ru/proektor-lenovo-t100</url>
         <price>8000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3796,10 +3555,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-245-BENQ-TK700" available="false">
+      <offer id="156500567207" available="false">
         <name>Проектор BenQ TK700</name>
         <vendor>BenQ</vendor>
-        <model>TK700</model>
         <url>https://caivvei.ru/proektor-benq-tk700</url>
         <price>97700</price>
         <currencyId>RUR</currencyId>
@@ -3810,11 +3568,10 @@
         <param name="Технология">DLP</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-246-CACTUS-CS-PRE-01B" available="false">
+      <offer id="736965515147" available="false">
         <name>Проектор Cactus CS-PRE.01B</name>
         <vendor>Cactus</vendor>
-        <model>CS-PRE.01B</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-cactus-cs-pre-01b</url>
+        <url>https://caivvei.ru/proektor-cactus-cs-pre-01b</url>
         <price>7100</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3829,10 +3586,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-247-INFOCUS-IN1008SL" available="false">
+      <offer id="565689523337" available="false">
         <name>Проектор InFocus IN1008SL</name>
         <vendor>InFocus</vendor>
-        <model>IN1008SL</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in1008sl</url>
         <price>80400</price>
         <currencyId>RUR</currencyId>
@@ -3844,10 +3600,9 @@
         <param name="Источник света">LED</param>
         <param name="Разъёмы">HDMI, USB</param>
       </offer>
-      <offer id="PRJ-248-INFOCUS-IN1028SL" available="false">
+      <offer id="859269727757" available="false">
         <name>Проектор InFocus IN1028SL</name>
         <vendor>InFocus</vendor>
-        <model>IN1028SL</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in1028sl</url>
         <price>152500</price>
         <currencyId>RUR</currencyId>
@@ -3860,11 +3615,10 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-249-XGIMI-ELFIN-FLIP-PLUS" available="false">
+      <offer id="821537461307" available="false">
         <name>Проектор XGIMI Elfin Flip Plus</name>
         <vendor>XGIMI</vendor>
-        <model>Elfin Flip Plus</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-elfin-flip-plus</url>
+        <url>https://caivvei.ru/proektor-xgimi-elfin-flip-plus</url>
         <price>36800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3877,11 +3631,10 @@
         <param name="Система">Google TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-250-EPSON-EB-X41" available="false">
+      <offer id="366662387377" available="false">
         <name>Проектор Epson EB-X41</name>
         <vendor>Epson</vendor>
-        <model>EB-X41</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-eb-x41</url>
+        <url>https://caivvei.ru/proektor-epson-eb-x41</url>
         <price>27900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3893,11 +3646,10 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-251-JMGO-O3-ULTRA" available="false">
+      <offer id="377081226727" available="false">
         <name>Проектор JMGO O3 Ultra</name>
         <vendor>JMGO</vendor>
-        <model>O3 Ultra</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-jmgo-o3-ultra</url>
+        <url>https://caivvei.ru/proektor-jmgo-o3-ultra</url>
         <price>100400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3910,11 +3662,10 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-252-XGIMI-RS30-PRO" available="false">
+      <offer id="829043165197" available="false">
         <name>Проектор XGIMI RS30 Pro</name>
         <vendor>XGIMI</vendor>
-        <model>RS30 Pro</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-rs30-pro</url>
+        <url>https://caivvei.ru/proektor-xgimi-rs30-pro</url>
         <price>83700</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3927,10 +3678,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-253-XIAOMI-LASER-PROJECTOR-3-4K" available="false">
+      <offer id="611385828807" available="false">
         <name>Проектор Xiaomi Laser Projector 3 4K</name>
         <vendor>Xiaomi</vendor>
-        <model>Laser Projector 3 4K</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-laser-projector-3-4k</url>
         <price>50700</price>
         <currencyId>RUR</currencyId>
@@ -3943,10 +3693,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Фокусировка">Автоматическая</param>
       </offer>
-      <offer id="PRJ-254-DEXP-M800" available="false">
+      <offer id="463787993237" available="false">
         <name>Проектор DEXP M800</name>
         <vendor>DEXP</vendor>
-        <model>M800</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-dexp-m800</url>
         <price>17000</price>
         <currencyId>RUR</currencyId>
@@ -3958,10 +3707,9 @@
         <param name="Система">Android</param>
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
       </offer>
-      <offer id="PRJ-255-PHILIPS-SCREENEO-U5" available="false">
+      <offer id="116974418687" available="false">
         <name>Проектор Philips Screeneo U5</name>
         <vendor>Philips</vendor>
-        <model>Screeneo U5</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-philips-screeneo-u5</url>
         <price>99000</price>
         <currencyId>RUR</currencyId>
@@ -3973,11 +3721,10 @@
         <param name="Источник света">Лазер</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-256-TOUYINGER-Q11W-ULTRA" available="false">
+      <offer id="755725990807" available="false">
         <name>Проектор TouYinger Q11W Ultra</name>
         <vendor>TouYinger</vendor>
-        <model>Q11W Ultra</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-touyinger-q11w-ultra</url>
+        <url>https://caivvei.ru/proektor-touyinger-q11w-ultra</url>
         <price>15000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -3991,10 +3738,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-257-VIEWSONIC-LSD500HD" available="false">
+      <offer id="887048220777" available="false">
         <name>Проектор ViewSonic LSD500HD</name>
         <vendor>ViewSonic</vendor>
-        <model>LSD500HD</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-lsd500hd</url>
         <price>93800</price>
         <currencyId>RUR</currencyId>
@@ -4005,10 +3751,9 @@
         <param name="Технология">DLP</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-258-ACER-X1329" available="false">
+      <offer id="121640500067" available="false">
         <name>Проектор Acer X1329</name>
         <vendor>Acer</vendor>
-        <model>X1329</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-acer-x1329</url>
         <price>33300</price>
         <currencyId>RUR</currencyId>
@@ -4019,10 +3764,9 @@
         <param name="Технология">DLP</param>
         <param name="Разъёмы">2 × HDMI, RCA</param>
       </offer>
-      <offer id="PRJ-259-INFOCUS-IN0038SL" available="false">
+      <offer id="370458184957" available="false">
         <name>Проектор InFocus IN0038SL</name>
         <vendor>InFocus</vendor>
-        <model>IN0038SL</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in0038sl</url>
         <price>54600</price>
         <currencyId>RUR</currencyId>
@@ -4033,11 +3777,10 @@
         <param name="Технология">DLP</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-260-LENOVO-XIAOXIN-100S" available="false">
+      <offer id="615595006847" available="false">
         <name>Проектор Lenovo Xiaoxin 100S</name>
         <vendor>Lenovo</vendor>
-        <model>Xiaoxin 100S</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-lenovo-xiaoxin-100s</url>
+        <url>https://caivvei.ru/proektor-lenovo-xiaoxin-100s</url>
         <price>9200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4050,10 +3793,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-261-MAGCUBIC-HY450" available="false">
+      <offer id="296086648287" available="false">
         <name>Проектор Magcubic HY450</name>
         <vendor>Magcubic</vendor>
-        <model>HY450</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-magcubic-hy450</url>
         <price>17900</price>
         <currencyId>RUR</currencyId>
@@ -4064,11 +3806,10 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-262-WANBO-T6R-MAX" available="false">
+      <offer id="337832333567" available="false">
         <name>Проектор Wanbo T6R Max</name>
         <vendor>Wanbo</vendor>
-        <model>T6R Max</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-wanbo-t6r-max</url>
+        <url>https://caivvei.ru/proektor-wanbo-t6r-max</url>
         <price>17900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4082,11 +3823,10 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-263-BENQ-TH685P" available="false">
+      <offer id="622253229067" available="false">
         <name>Проектор BenQ TH685P</name>
         <vendor>BenQ</vendor>
-        <model>TH685P</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-benq-th685p</url>
+        <url>https://caivvei.ru/proektor-benq-th685p</url>
         <price>44300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4097,11 +3837,10 @@
         <param name="Формат">16:9</param>
         <param name="Яркость">3500 ANSI лм</param>
       </offer>
-      <offer id="PRJ-264-CACTUS-CS-PRM-04WT" available="false">
+      <offer id="842085849917" available="false">
         <name>Проектор Cactus CS-PRM.04WT</name>
         <vendor>Cactus</vendor>
-        <model>CS-PRM.04WT</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-cactus-cs-prm-04wt</url>
+        <url>https://caivvei.ru/proektor-cactus-cs-prm-04wt</url>
         <price>14300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4114,10 +3853,9 @@
         <param name="Разъёмы">HDMI</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-265-LG-HU710PB" available="false">
+      <offer id="140219020657" available="false">
         <name>Проектор LG HU710PB</name>
         <vendor>LG</vendor>
-        <model>HU710PB</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-lg-hu710pb</url>
         <price>98100</price>
         <currencyId>RUR</currencyId>
@@ -4129,10 +3867,9 @@
         <param name="Источник света">Лазер</param>
         <param name="Беспроводная связь">Bluetooth</param>
       </offer>
-      <offer id="PRJ-266-ACER-X119H" available="false">
+      <offer id="907238926397" available="false">
         <name>Проектор Acer X119H</name>
         <vendor>Acer</vendor>
-        <model>X119H</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-acer-x119h</url>
         <price>34100</price>
         <currencyId>RUR</currencyId>
@@ -4142,10 +3879,9 @@
         <param name="Технология">DLP</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-267-EVERYCOM-HQ9W-ULTRA-MAX" available="false">
+      <offer id="153248735007" available="false">
         <name>Проектор Everycom HQ9W Ultra Max</name>
         <vendor>Everycom</vendor>
-        <model>HQ9W Ultra Max</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-everycom-hq9w-ultra-max</url>
         <price>21500</price>
         <currencyId>RUR</currencyId>
@@ -4158,10 +3894,9 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-268-THUNDEAL-TDA6" available="false">
+      <offer id="115672270647" available="false">
         <name>Проектор ThundeaL TDA6</name>
         <vendor>ThundeaL</vendor>
-        <model>TDA6</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-thundeal-tda6</url>
         <price>39100</price>
         <currencyId>RUR</currencyId>
@@ -4174,10 +3909,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-269-VIEWSONIC-PS502X" available="false">
+      <offer id="872287358827" available="false">
         <name>Проектор ViewSonic PS502X</name>
         <vendor>ViewSonic</vendor>
-        <model>PS502X</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-ps502x</url>
         <price>42700</price>
         <currencyId>RUR</currencyId>
@@ -4189,11 +3923,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-270-WANBO-X1-PRO" available="false">
+      <offer id="192127828237" available="false">
         <name>Проектор Wanbo X1 Pro</name>
         <vendor>Wanbo</vendor>
-        <model>X1 Pro</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-wanbo-x1-pro</url>
+        <url>https://caivvei.ru/proektor-wanbo-x1-pro</url>
         <price>7700</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4204,11 +3937,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-272-DANGBEI-N2-MINI" available="false">
+      <offer id="500655347617" available="false">
         <name>Проектор Dangbei N2 Mini</name>
         <vendor>Dangbei</vendor>
-        <model>N2 Mini</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-n2-mini</url>
+        <url>https://caivvei.ru/proektor-dangbei-n2-mini</url>
         <price>9600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4220,10 +3952,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-273-LG-PH450UG" available="false">
+      <offer id="605655448297" available="false">
         <name>Проектор LG PH450UG</name>
         <vendor>LG</vendor>
-        <model>PH450UG</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-lg-ph450ug</url>
         <price>117500</price>
         <currencyId>RUR</currencyId>
@@ -4236,10 +3967,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-274-WZATCO-D13" available="false">
+      <offer id="719336921357" available="false">
         <name>Проектор WZATCO D13</name>
         <vendor>WZATCO</vendor>
-        <model>D13</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-wzatco-d13</url>
         <price>23700</price>
         <currencyId>RUR</currencyId>
@@ -4252,11 +3982,10 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-275-DANGBEI-D7X" available="false">
+      <offer id="851566434607" available="false">
         <name>Проектор Dangbei D7X</name>
         <vendor>Dangbei</vendor>
-        <model>D7X</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-dangbei-d7x</url>
+        <url>https://caivvei.ru/proektor-dangbei-d7x</url>
         <price>35800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4267,10 +3996,9 @@
         <param name="Источник света">Лазер</param>
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
       </offer>
-      <offer id="PRJ-276-ROMBICA-MULTIVERSE-NANO-Q" available="false">
+      <offer id="915103339037" available="false">
         <name>Проектор Rombica Multiverse Nano Q</name>
         <vendor>Rombica</vendor>
-        <model>Multiverse Nano Q</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-rombica-multiverse-nano-q</url>
         <price>5600</price>
         <currencyId>RUR</currencyId>
@@ -4283,11 +4011,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-277-XGIMI-Z6-POLAR" available="false">
+      <offer id="568300832877" available="false">
         <name>Проектор XGIMI Z6 Polar</name>
         <vendor>XGIMI</vendor>
-        <model>Z6 Polar</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xgimi-z6-polar</url>
+        <url>https://caivvei.ru/proektor-xgimi-z6-polar</url>
         <price>32800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4297,11 +4024,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-278-EPSON-EB-E12" available="false">
+      <offer id="837565367397" available="false">
         <name>Проектор Epson EB-E12</name>
         <vendor>Epson</vendor>
-        <model>EB-E12</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-eb-e12</url>
+        <url>https://caivvei.ru/proektor-epson-eb-e12</url>
         <price>26600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4311,11 +4037,10 @@
         <param name="Технология">3LCD</param>
         <param name="Разъёмы">HDMI, USB</param>
       </offer>
-      <offer id="PRJ-279-EPSON-EMP-X5" available="false">
+      <offer id="126026180887" available="false">
         <name>Проектор Epson EMP-X5</name>
         <vendor>Epson</vendor>
-        <model>EMP-X5</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-emp-x5</url>
+        <url>https://caivvei.ru/proektor-epson-emp-x5</url>
         <price>143100</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4324,11 +4049,10 @@
         <param name="Разрешение">1024 × 768</param>
         <param name="Технология">3LCD</param>
       </offer>
-      <offer id="PRJ-280-FLIXTONE-D9W-ULTRA" available="false">
+      <offer id="365598027057" available="false">
         <name>Проектор FlixTone D9W Ultra</name>
         <vendor>FlixTone</vendor>
-        <model>D9W Ultra</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-flixtone-d9w-ultra</url>
+        <url>https://caivvei.ru/proektor-flixtone-d9w-ultra</url>
         <price>30400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4339,11 +4063,10 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-281-CACTUS-CS-H3" available="false">
+      <offer id="553671858077" available="false">
         <name>Проектор Cactus CS-H3</name>
         <vendor>Cactus</vendor>
-        <model>CS-H3</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-cactus-cs-h3</url>
+        <url>https://caivvei.ru/proektor-cactus-cs-h3</url>
         <price>43300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4353,10 +4076,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Разъёмы">HDMI</param>
       </offer>
-      <offer id="PRJ-282-HISENSE-C3-PRO" available="false">
+      <offer id="832055269717" available="false">
         <name>Проектор Hisense C3 Pro</name>
         <vendor>Hisense</vendor>
-        <model>C3 Pro</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-hisense-c3-pro</url>
         <price>172700</price>
         <currencyId>RUR</currencyId>
@@ -4368,10 +4090,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Разъёмы">HDMI, USB</param>
       </offer>
-      <offer id="PRJ-283-INFOCUS-IN1024" available="false">
+      <offer id="246688670097" available="false">
         <name>Проектор InFocus IN1024</name>
         <vendor>InFocus</vendor>
-        <model>IN1024</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in1024</url>
         <price>45300</price>
         <currencyId>RUR</currencyId>
@@ -4384,10 +4105,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Формат">4:3</param>
       </offer>
-      <offer id="PRJ-284-LUCKYROAD-F70" available="false">
+      <offer id="561939876617" available="false">
         <name>Проектор Luckyroad F70</name>
         <vendor>Luckyroad</vendor>
-        <model>F70</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-luckyroad-f70</url>
         <price>6200</price>
         <currencyId>RUR</currencyId>
@@ -4399,11 +4119,10 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-285-BENQ-MS527" available="false">
+      <offer id="154002444827" available="false">
         <name>Проектор BenQ MS527</name>
         <vendor>BenQ</vendor>
-        <model>MS527</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-benq-ms527</url>
+        <url>https://caivvei.ru/proektor-benq-ms527</url>
         <price>12300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4414,10 +4133,9 @@
         <param name="Источник света">Лампа</param>
         <param name="Фокусировка">Ручная</param>
       </offer>
-      <offer id="PRJ-286-BYINTEK-X25" available="false">
+      <offer id="708499793327" available="false">
         <name>Проектор BYINTEK X25</name>
         <vendor>BYINTEK</vendor>
-        <model>X25</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-x25</url>
         <price>27800</price>
         <currencyId>RUR</currencyId>
@@ -4432,11 +4150,10 @@
         <param name="Система">Android</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-287-EPSON-EB-X12" available="false">
+      <offer id="804292622257" available="false">
         <name>Проектор Epson EB-X12</name>
         <vendor>Epson</vendor>
-        <model>EB-X12</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-eb-x12</url>
+        <url>https://caivvei.ru/proektor-epson-eb-x12</url>
         <price>51300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4445,11 +4162,10 @@
         <param name="Разрешение">1024 × 768</param>
         <param name="Технология">3LCD</param>
       </offer>
-      <offer id="PRJ-288-EPSON-EH-TW5650" available="false">
+      <offer id="479411573117" available="false">
         <name>Проектор Epson EH-TW5650</name>
         <vendor>Epson</vendor>
-        <model>EH-TW5650</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-epson-eh-tw5650</url>
+        <url>https://caivvei.ru/proektor-epson-eh-tw5650</url>
         <price>54100</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4461,10 +4177,9 @@
         <param name="Фокусировка">Ручная</param>
         <param name="Технология">3LCD</param>
       </offer>
-      <offer id="PRJ-289-HISENSE-PX3-PRO" available="false">
+      <offer id="285482642997" available="false">
         <name>Проектор Hisense PX3-Pro</name>
         <vendor>Hisense</vendor>
-        <model>PX3-Pro</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-hisense-px3-pro</url>
         <price>247400</price>
         <currencyId>RUR</currencyId>
@@ -4477,10 +4192,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">VIDAA</param>
       </offer>
-      <offer id="PRJ-290-XIAOMI-MI-4K-LASER-PROJECTOR-150" available="false">
+      <offer id="981058648937" available="false">
         <name>Проектор Xiaomi Mi 4K Laser Projector 150</name>
         <vendor>Xiaomi</vendor>
-        <model>Mi 4K Laser Projector 150</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-xiaomi-mi-4k-laser-projector-150</url>
         <price>152900</price>
         <currencyId>RUR</currencyId>
@@ -4492,11 +4206,10 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-291-XNANO-X1-PRO" available="false">
+      <offer id="515946274527" available="false">
         <name>Проектор Xnano X1 Pro</name>
         <vendor>Xnano</vendor>
-        <model>X1 Pro</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-xnano-x1-pro</url>
+        <url>https://caivvei.ru/proektor-xnano-x1-pro</url>
         <price>10800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4508,10 +4221,9 @@
         <param name="Фокусировка">Автоматическая</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-292-BYINTEK-R90-MAX" available="false">
+      <offer id="499683853767" available="false">
         <name>Проектор BYINTEK R90 Max</name>
         <vendor>BYINTEK</vendor>
-        <model>R90 Max</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-r90-max</url>
         <price>44300</price>
         <currencyId>RUR</currencyId>
@@ -4521,10 +4233,9 @@
         <param name="Разрешение">1920 × 1080</param>
         <param name="Технология">DLP</param>
       </offer>
-      <offer id="PRJ-293-INFOCUS-IN3058SL" available="false">
+      <offer id="351329073967" available="false">
         <name>Проектор InFocus IN3058SL</name>
         <vendor>InFocus</vendor>
-        <model>IN3058SL</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-infocus-in3058sl</url>
         <price>25700</price>
         <currencyId>RUR</currencyId>
@@ -4539,10 +4250,9 @@
         <param name="Система">Google TV</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-294-LUCKYROAD-X8-PRO" available="false">
+      <offer id="375307903087" available="false">
         <name>Проектор Luckyroad X8 Pro</name>
         <vendor>Luckyroad</vendor>
-        <model>X8 Pro</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-luckyroad-x8-pro</url>
         <price>6300</price>
         <currencyId>RUR</currencyId>
@@ -4553,11 +4263,10 @@
         <param name="Система">Android</param>
         <param name="Беспроводная связь">Wi-Fi</param>
       </offer>
-      <offer id="PRJ-295-TOUYINGER-Q12W-PRO" available="false">
+      <offer id="128716664227" available="false">
         <name>Проектор TouYinger Q12W Pro</name>
         <vendor>TouYinger</vendor>
-        <model>Q12W Pro</model>
-        <url>https://caivvei.ru/katalog-proektorov?model=proektor-touyinger-q12w-pro</url>
+        <url>https://caivvei.ru/proektor-touyinger-q12w-pro</url>
         <price>21300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -4568,10 +4277,9 @@
         <param name="Беспроводная связь">Wi-Fi, Bluetooth</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-296-VIEWSONIC-LS740HD" available="false">
+      <offer id="148668107237" available="false">
         <name>Проектор ViewSonic LS740HD</name>
         <vendor>ViewSonic</vendor>
-        <model>LS740HD</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-ls740hd</url>
         <price>72700</price>
         <currencyId>RUR</currencyId>
@@ -4584,10 +4292,9 @@
         <param name="Разъёмы">HDMI, USB</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-297-VIEWSONIC-X2-4K-PRO" available="false">
+      <offer id="126667679227" available="false">
         <name>Проектор ViewSonic X2-4K PRO</name>
         <vendor>ViewSonic</vendor>
-        <model>X2-4K PRO</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-viewsonic-x2-4k-pro</url>
         <price>93300</price>
         <currencyId>RUR</currencyId>
@@ -4598,10 +4305,9 @@
         <param name="Технология">DLP</param>
         <param name="Формат">16:9</param>
       </offer>
-      <offer id="PRJ-298-BYINTEK-U6" available="false">
+      <offer id="960371620977" available="false">
         <name>Проектор BYINTEK U6</name>
         <vendor>BYINTEK</vendor>
-        <model>U6</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-byintek-u6</url>
         <price>9800</price>
         <currencyId>RUR</currencyId>
@@ -4613,10 +4319,9 @@
         <param name="Источник света">LED</param>
         <param name="Беспроводная связь">Wi-Fi</param>
       </offer>
-      <offer id="PRJ-299-EVERYCOM-E700" available="false">
+      <offer id="130421143397" available="false">
         <name>Проектор Everycom E700</name>
         <vendor>Everycom</vendor>
-        <model>E700</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-everycom-e700</url>
         <price>24600</price>
         <currencyId>RUR</currencyId>
@@ -4627,10 +4332,9 @@
         <param name="Беспроводная связь">Wi-Fi</param>
         <param name="Система">Android</param>
       </offer>
-      <offer id="PRJ-300-ROMBICA-RAY-BOX-W1" available="false">
+      <offer id="719680836397" available="false">
         <name>Проектор Rombica Ray Box W1</name>
         <vendor>Rombica</vendor>
-        <model>Ray Box W1</model>
         <url>https://caivvei.ru/katalog-proektorov?model=proektor-rombica-ray-box-w1</url>
         <price>2400</price>
         <currencyId>RUR</currencyId>
